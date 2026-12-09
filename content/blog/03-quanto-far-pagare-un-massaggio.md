@@ -87,7 +87,7 @@ Cosa ci dice l’esempio?
 - Un prezzo che sembra in linea con il mercato può essere troppo basso per la tua realtà se non hai l’agenda piena.
 - Alzare la qualità dell’offerta e la regolarità dell’agenda cambia i numeri più di qualsiasi sconto.
 
-Per fare lo stesso calcolo con i tuoi dati, puoi usare il **Wellness Profit Calculator**, lo strumento che fa parte dei bonus di Metodo A.G.E.N.D.A..
+Per fare lo stesso calcolo con i tuoi dati, puoi usare il [**Wellness Profit Calculator**](/prodotti/wellness-profit-calculator), il mio foglio di calcolo per chi lavora nel benessere.
 
 ## Prezzo singolo o pacchetto?
 

@@ -8,8 +8,8 @@ const GROUPS: { id: string; title: string; lead: string; items: P[] }[] = [
   {
     id: "affiancamento", title: "Percorsi di *affiancamento*", lead: "Lavoriamo insieme, con una guida vera: per far crescere la tua attività o per imparare a massaggiare.",
     items: [
-      { id: "corso-agenda", t: "Metodo A.G.E.N.D.A.", d: "Ritrovi direzione e riempi l'agenda: impari a farti scegliere online e a far tornare le clienti, con me al tuo fianco.", fmt: "Per chi lavora nel benessere", price: "", badge: "Con me al tuo fianco", href: "/percorsi/metodo-agenda" },
-      { id: "corso-wm", t: "Metodo Sold Out", d: "Il massimo affiancamento, a tu per tu: lavoriamo insieme finché non diventi il riferimento del tuo territorio.", fmt: "Il massimo affiancamento", price: "", badge: "Pochi posti alla volta", href: "/percorsi/sold-out" },
+      { id: "corso-agenda", t: "Metodo A.G.E.N.D.A.", d: "Un affiancamento di gruppo: entri in un gruppo di colleghi e io vi guido a farvi trovare, farvi scegliere e riempire l'agenda.", fmt: "Per chi lavora nel benessere", price: "", badge: "In gruppo", href: "/percorsi/metodo-agenda" },
+      { id: "corso-wm", t: "Sold Out", d: "Il mio percorso più esclusivo: 6 mesi di mentoring completamente individuale, per diventare il riferimento del tuo territorio.", fmt: "Mentoring 1:1", price: "", badge: "Il più esclusivo", href: "/percorsi/sold-out" },
       { id: "corso-flowshape", t: "FlowShape · Massaggio drenante", d: "Il drenante che si vede dalla prima seduta: il mio protocollo, zona per zona, con 2 call individuali.", fmt: "Accademia RD Method", price: "", badge: "Nuovo", href: "/corsi/massaggio-drenante-flowshape" },
       { id: "corso-rd-vetrina", t: "Accademia RD Method", d: "Tutti i miei protocolli di massaggio, in corsi online: uno per protocollo.", fmt: "Per le tue mani", price: "", href: "/percorsi/metodo-rita-dolbakian" },
     ],

@@ -21,8 +21,8 @@ const STEPS = [
 ] as const;
 
 const RESULT = {
-  agenda: { t: "Metodo A.G.E.N.D.A.", d: "Il primo affiancamento: direzione e continuità per la tua attività.", href: "/percorsi/metodo-agenda" },
-  mastery: { t: "Metodo Sold Out", d: "Il massimo affiancamento, a tu per tu con me, finché non diventi il riferimento del tuo territorio.", href: "/percorsi/sold-out" },
+  agenda: { t: "Metodo A.G.E.N.D.A.", d: "Un affiancamento di gruppo, con altri colleghi e me che vi guido: direzione e continuità per la tua attività.", href: "/percorsi/metodo-agenda" },
+  mastery: { t: "Sold Out", d: "Il mio percorso più esclusivo, completamente individuale: io e te, a tu per tu, per farti diventare il riferimento del tuo territorio.", href: "/percorsi/sold-out" },
   rd: { t: "Accademia RD Method", d: "Imparare i miei protocolli di massaggio, con corsi online e 2 call con me.", href: "/percorsi/metodo-rita-dolbakian" },
 } as const;
 

@@ -5,23 +5,23 @@ import { Heading, Reveal } from "@/components/Motion";
 import { meta } from "@/lib/seo";
 import { Crumbs } from "@/components/Crumbs";
 
-export const metadata = meta("Mentoring per operatori del benessere: Metodo A.G.E.N.D.A. e Sold Out", "I due percorsi di mentoring di Rita Dolbakian per riempire l'agenda: Metodo A.G.E.N.D.A., per imparare con lei al fianco, e Sold Out, il massimo affiancamento con il suo team.", "/servizi/mentoring", "/media/rita-agenda-lettino.webp");
+export const metadata = meta("Mentoring per operatori del benessere: Metodo A.G.E.N.D.A. e Sold Out", "I due percorsi di mentoring di Rita Dolbakian per riempire l'agenda: Metodo A.G.E.N.D.A., un affiancamento di gruppo con altri colleghi, e Sold Out, il suo percorso più esclusivo, completamente individuale.", "/servizi/mentoring", "/media/rita-agenda-lettino.webp");
 
 const PERCORSI = [
-  { href: "/percorsi/metodo-agenda", img: "corso-agenda", k: "Impari tu, con me che ti seguo", t: "Metodo A.G.E.N.D.A.", d: "Sei mesi per imparare a farti trovare sui social, farti scegliere e far tornare chi è già stata da te. Videocorso, call individuali con me e la chat per non restare mai sola.", dark: true },
-  { href: "/percorsi/sold-out", img: "corso-wm", k: "Lo facciamo insieme, ogni settimana", t: "Sold Out", d: "Il massimo affiancamento: una call a settimana con me, rivedo io i tuoi contenuti e il mio team pensa alla parte tecnica. Pochi posti a trimestre.", dark: false },
+  { href: "/percorsi/metodo-agenda", img: "corso-agenda", k: "In gruppo, con me che vi guido", t: "Metodo A.G.E.N.D.A.", d: "Entri in un gruppo di massaggiatori e operatori del benessere che fanno il tuo stesso lavoro, e io vi guido. Impari a farti trovare, a farti scegliere e a far tornare chi è già stato da te, senza restare da sola.", dark: true },
+  { href: "/percorsi/sold-out", img: "corso-wm", k: "Io e te, a tu per tu", t: "Sold Out", d: "Il mio percorso più esclusivo: 6 mesi di mentoring completamente individuale. Tutta la mia attenzione sulla tua attività, per diventare il riferimento del tuo territorio.", dark: false },
 ];
 
 export default function Mentoring() {
   return (
     <>
       <Crumbs trail={[["Servizi", "/servizi"], ["Mentoring", "/servizi/mentoring"]]} />
-      <PageHero dark bgId="hero-ritratto" eyebrow="Mentoring" title="Riempi l'agenda *con il mio metodo*." answer="Due percorsi, lo stesso metodo. Cambia quanto ti affianco io: scegli quello che ti somiglia oggi, o lo capiamo insieme in call.">
+      <PageHero dark bgId="hero-ritratto" eyebrow="Mentoring" title="Riempi l'agenda *con il mio metodo*." answer="Due percorsi: uno di gruppo, insieme ad altri colleghi, e uno completamente individuale. Scegli quello che ti somiglia oggi, o lo capiamo insieme in call.">
         <Link href="/call-orientamento" className="btn btn-primary">Prenota la call <span className="arr">→</span></Link>
       </PageHero>
       <section className="section">
         <div className="wrap">
-          <Heading text="Due percorsi, *un solo metodo*." className="text-5xl md:text-6xl max-w-3xl" />
+          <Heading text="Due percorsi, *una sola guida*." className="text-5xl md:text-6xl max-w-3xl" />
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             {PERCORSI.map((p, i) => (
               <Reveal key={p.href} delay={i * 0.1}>
@@ -40,8 +40,8 @@ export default function Mentoring() {
         </div>
       </section>
       <Faq items={[
-        { q: "Qual è la differenza tra i due percorsi?", a: "Nel Metodo A.G.E.N.D.A. impari a fare da sola, con me che ti seguo. In Sold Out ogni settimana rivedo io i tuoi contenuti prima che escano, e la parte tecnica la fa il mio team." },
-        { q: "Da quale parto?", a: "Di solito dal Metodo A.G.E.N.D.A. Se in call vediamo che sei pronta a correre, puoi entrare subito in Sold Out." },
+        { q: "Qual è la differenza tra i due percorsi?", a: "Il Metodo A.G.E.N.D.A. è un affiancamento di gruppo: entri in un gruppo di colleghi e io vi guido. Sold Out è il mio percorso più esclusivo, completamente individuale: 6 mesi io e te, a tu per tu. Il resto te lo spiego in call." },
+        { q: "Da quale parto?", a: "Di solito dal Metodo A.G.E.N.D.A. Se in call vediamo che fa per te, puoi entrare direttamente in Sold Out." },
         { q: "Quanto costano?", a: "Te lo dico in call, dopo aver capito qual è il percorso giusto per te." },
       ]} />
       <CtaBand title="Capiamo insieme *da dove partire*." sub="La call è gratuita e in videochiamata." />

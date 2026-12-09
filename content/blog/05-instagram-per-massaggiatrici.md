@@ -177,4 +177,4 @@ Dipende da dove si trova il tuo pubblico e da cosa ti viene naturale. Se parti d
 
 Un passo alla volta: aggiorna la bio con la struttura di tre righe, scegli quattro storie in evidenza e pubblica il primo contenuto utile della settimana.
 
-Se vuoi una guida più completa per trasformare chi ti segue in clienti, in modo naturale e senza stress, scarica **“Guida Metodo A.G.E.N.D.A.”**: [Scarica la guida gratuita](/guida-gratuita). E se vuoi approfondire con un percorso strutturato su Instagram, contenuti e vendita nei messaggi, scopri [Metodo A.G.E.N.D.A.](/percorsi/metodo-agenda).
+Se vuoi una guida più completa per trasformare chi ti segue in clienti, in modo naturale e senza stress, scarica **“Guida Metodo A.G.E.N.D.A.”**: [Scarica la guida gratuita](/guida-gratuita). E se vuoi lavorarci in gruppo con altri colleghi, con me che vi guido, scopri il [Metodo A.G.E.N.D.A.](/percorsi/metodo-agenda).

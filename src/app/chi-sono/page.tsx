@@ -95,7 +95,7 @@ export default function ChiSono() {
 
       <Chapter id="oggi" n="05" label="Oggi" title="Dal 2024 lo insegno *a te*." img={<Slot kind="foto" id="story-oggi" label="Rita oggi" ratio="4/5" art="arch" />}>
         <p>Dal 2024, attraverso la mia Srl, insegno quello che ho imparato a chi lavora nel benessere. Ho trasformato il mio metodo in due percorsi: uno per la tua attività, uno per le tue mani.</p>
-        <p>Con il <Link href="/percorsi/metodo-agenda" className="ulink text-ink">Metodo A.G.E.N.D.A.</Link> e <Link href="/percorsi/sold-out" className="ulink text-ink">Metodo Sold Out</Link> ti aiuto a farti trovare e scegliere. Con l'<Link href="/percorsi/metodo-rita-dolbakian" className="ulink text-ink">Accademia RD Method</Link> ti insegno i miei protocolli di massaggio. Seguo poche persone alla volta, perché voglio esserci davvero.</p>
+        <p>Con il <Link href="/percorsi/metodo-agenda" className="ulink text-ink">Metodo A.G.E.N.D.A.</Link> e <Link href="/percorsi/sold-out" className="ulink text-ink">Sold Out</Link> ti aiuto a farti trovare e scegliere. Con l'<Link href="/percorsi/metodo-rita-dolbakian" className="ulink text-ink">Accademia RD Method</Link> ti insegno i miei protocolli di massaggio. Seguo poche persone alla volta, perché voglio esserci davvero.</p>
         <div className="flex flex-wrap gap-3 pt-2"><Link href="/call-orientamento" className="btn btn-primary">Prenota la call con me <span className="arr">→</span></Link><Link href="/servizi" className="btn btn-ghost">Scopri i servizi</Link></div>
       </Chapter>
 
@@ -170,7 +170,7 @@ export default function ChiSono() {
         { q: "Chi sei?", a: "Sono Rita Dolbakian, massaggiatrice e formatrice nel benessere. Per 13 anni ho massaggiato nelle case più esclusive di Milano e dal 2024 insegno a operatrici e operatori del benessere a farsi scegliere e riempire l'agenda." },
         { q: "Che clienti hai avuto?", a: "In 13 anni ho lavorato a Milano con clienti esigenti: imprenditori, volti della TV, dello spettacolo e dello sport. Persone abituate al meglio, che scelgono di chi si fidano." },
         { q: "Cosa ti ha fatto scegliere da clienti così?", a: "Ho capito che la tecnica apre la porta, ma a farti scegliere e pagare bene è come ti presenti, come comunichi il tuo valore e la fiducia che trasmetti: identità, posizionamento e social usati nel modo giusto." },
-        { q: "Di cosa ti occupi oggi?", a: "Aiuto operatrici e operatori del benessere a trovare direzione e clienti (Metodo A.G.E.N.D.A. e Metodo Sold Out) e insegno i miei protocolli di massaggio con l'Accademia RD Method, in corsi online." },
+        { q: "Di cosa ti occupi oggi?", a: "Aiuto operatrici e operatori del benessere a trovare direzione e clienti (Metodo A.G.E.N.D.A., in gruppo, e Sold Out, a tu per tu) e insegno i miei protocolli di massaggio con l'Accademia RD Method, in corsi online." },
         { q: "Perché segui poche persone alla volta?", a: "Perché se ti seguo voglio sapere come ti chiami e a che punto sei. Con cento persone insieme non ci riuscirei." },
         { q: "Come posso lavorare con te?", a: "Si parte dalla guida gratuita o dalla call di orientamento. Da lì capiamo insieme quale percorso ha senso." },
         { q: "Dove ti trovo sui social?", a: "Su Instagram @rita_dolbakian, su YouTube e su TikTok @rita.dolbakian." },

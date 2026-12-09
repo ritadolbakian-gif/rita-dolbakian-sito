@@ -1,7 +1,7 @@
 import { ReviewsSection } from "@/components/Reviews";
 import { PageNav } from "@/components/PageNav";
-import { Outcomes, Steps, Objections, DetailSteps } from "@/components/Sections";
-import { PageHero, Label, CtaBand, Faq, Tbc, JsonLd, courseLd } from "@/components/Ui";
+import { Outcomes, Steps } from "@/components/Sections";
+import { PageHero, Label, CtaBand, Faq, JsonLd, courseLd } from "@/components/Ui";
 import { Heading, Reveal } from "@/components/Motion";
 import { meta } from "@/lib/seo";
 import Link from "next/link";
@@ -9,118 +9,95 @@ import { TrustBar } from "@/components/Proof";
 import { TestimonialWall } from "@/components/TestimonialWall";
 import { Crumbs } from "@/components/Crumbs";
 
-export const metadata = meta("Metodo Sold Out: mentorship 1:1 per operatrici del benessere", "Metodo Sold Out di Rita Dolbakian: mentorship 1:1 di 6 mesi per operatrici del benessere che vogliono diventare il riferimento del proprio territorio.", "/percorsi/sold-out", "/media/hero-palco.webp");
+export const metadata = meta("Sold Out: il mentoring 1:1 più esclusivo per operatori del benessere", "Sold Out è il percorso più esclusivo di Rita Dolbakian: 6 mesi di mentoring completamente individuale per operatori del benessere che vogliono diventare il riferimento del proprio territorio.", "/percorsi/sold-out", "/media/hero-palco.webp");
 
 export default function SoldOut() {
   return (
     <>
-      <Crumbs trail={[["Servizi", "/servizi"], ["Mentoring", "/servizi/mentoring"], ["Metodo Sold Out", "/percorsi/sold-out"]]} />
-      <JsonLd data={courseLd("Metodo Sold Out", "Mentorship 1:1 di 6 mesi con Rita Dolbakian per operatrici del benessere: una call individuale a settimana, revisione dei contenuti, landing page, prodotto digitale e piattaforma realizzati dal team. 8 posti a trimestre.", "/percorsi/sold-out", ["online", "blended"])} />
-      <PageHero dark bgId="hero-palco" eyebrow="Mentorship 1:1 · Metodo Sold Out" title="Da brava ma *invisibile* a riferimento del tuo territorio." answer="Metodo Sold Out è la mia mentorship 1:1 di 6 mesi per operatrici del benessere: una call a settimana con me, la revisione dei tuoi contenuti e tutto ciò che si può fare al posto tuo (landing page, prodotto digitale, piattaforma) lo facciamo noi. A te restano la faccia, la voce e le tue clienti. Lavoriamo su due piattaforme: Instagram e TikTok.">
-        <Link href="#candidatura" className="btn btn-primary">Candidati <span className="arr">→</span></Link>
-        <Link href="/call-orientamento" className="btn btn-ghost">Prima parliamone</Link>
+      <Crumbs trail={[["Servizi", "/servizi"], ["Mentoring", "/servizi/mentoring"], ["Sold Out", "/percorsi/sold-out"]]} />
+      <JsonLd data={courseLd("Sold Out", "Il percorso più esclusivo di Rita Dolbakian, massaggiatrice dal 2013: 6 mesi di mentoring completamente individuale, a tu per tu, per operatori del benessere che vogliono diventare il riferimento del proprio territorio.", "/percorsi/sold-out", ["online"])} />
+      <PageHero dark bgId="hero-palco" eyebrow="Mentoring 1:1 · Sold Out" title="Da bravi ma *invisibili* a riferimento del proprio territorio." answer="Sold Out è il mio percorso più esclusivo: 6 mesi in cui lavoriamo io e te, a tu per tu. Nessun gruppo, nessun programma uguale per tutti: tutta la mia attenzione sulla tua attività, sulla tua storia e sulle tue clienti.">
+        <Link href="/call-orientamento" className="btn btn-primary">Prenota la call <span className="arr">→</span></Link>
       </PageHero>
 
-      <PageNav items={[{ id: "risultati", t: "Risultati" }, { id: "candidatura", t: "Posti" }, { id: "domande", t: "Domande" }]} cta={{ href: "/call-orientamento", label: "Prenota la call" }} />
+      <PageNav items={[{ id: "cose", t: "Cos'è" }, { id: "risultati", t: "Risultati" }, { id: "domande", t: "Domande" }]} cta={{ href: "/call-orientamento", label: "Prenota la call" }} />
 
       <section className="section pt-12">
         <div className="wrap grid gap-14 lg:grid-cols-2">
           <div>
-            <Label n="01" t="Il contesto" />
+            <Label n="01" t="Ti riconosci?" />
             <Heading text="Hai mani straordinarie. E ogni mese è *una scommessa*." className="text-4xl md:text-6xl" />
           </div>
           <Reveal>
             <div className="space-y-4 text-lg text-stone">
-              <p>Hai tecniche solide, clienti che ti adorano. Eppure ogni mese ti chiedi se l'agenda si riempirà. Aspetti il passaparola, pubblichi qualche post quando ti ricordi, confronti i prezzi con la collega del centro accanto.</p>
-              <p className="text-ink">Il problema non è la tua bravura. È che nessuno ti ha insegnato a trasformare le tue competenze in un'identità riconoscibile sui social, dove oggi molte clienti cercano chi le segue.</p>
+              <p>Hai tecniche solide e clienti che ti adorano. Eppure ogni mese ti chiedi se l'agenda si riempirà. Aspetti il passaparola, pubblichi quando ti ricordi, confronti i prezzi con la collega del centro accanto. E intanto regali sconti e trattamenti per non perdere nessuno.</p>
+              <p className="text-ink">Il problema non è la tua bravura. È che nessuno ti ha insegnato a trasformarla in un nome che le persone riconoscono e scelgono.</p>
             </div>
           </Reveal>
         </div>
       </section>
 
-
-      <section className="section-dark section">
-        <div className="wrap grid gap-10 lg:grid-cols-[0.6fr_1.4fr] items-center">
-          <Reveal><p className="font-display text-[clamp(5rem,16vw,11rem)] kw leading-none">80%+</p></Reveal>
+      <section id="cose" className="section-dark section scroll-mt-28">
+        <div className="wrap grid gap-10 lg:grid-cols-2 items-center">
+          <div>
+            <Label n="02" t="Cos'è, in parole semplici" />
+            <Heading text="Io e te. *Per sei mesi*." className="text-5xl md:text-6xl" />
+          </div>
           <Reveal delay={0.1}>
-            <p className="eyebrow mb-4">Il dato che cambia tutto</p>
-            <p className="font-display text-3xl md:text-5xl leading-tight">delle donne tra i 25 e i 55 anni, il target perfetto del massaggio benessere, sceglie il proprio operatore di fiducia su Instagram.</p>
-            <p className="mt-6 text-lg text-ivory/75">Non da Google. Non dal passaparola. Da Instagram. Un percorso personale, per portarti da «brava ma invisibile» a «riferimento riconoscibile del tuo territorio» in 6 mesi, lavorando su due piattaforme: Instagram e TikTok.</p>
+            <div className="space-y-4 text-lg text-ivory/80">
+              <p>Sono massaggiatrice a domicilio dal 2013. Ho lavorato nelle case più esclusive di Milano, con imprenditori e volti noti di TV, spettacolo e sport. So cosa vuol dire essere scelta per il proprio valore, e so quanto lavoro c'è dietro.</p>
+              <p>Sold Out è il mio percorso più esclusivo: un mentoring completamente individuale. Non entri in un gruppo e non segui un programma uguale per tutti. Lavoriamo sulla tua attività, con la tua storia e le tue clienti, e io ti seguo da vicino per sei mesi.</p>
+              <p className="text-ivory">Per questo seguo poche persone alla volta: l'attenzione che ti do è vera, e non si divide.</p>
+            </div>
           </Reveal>
         </div>
       </section>
 
-      <Outcomes n="02" label="L'obiettivo" title="Cosa costruiamo *insieme* in 6 mesi." cols={3} note={<span className="text-xs">Descrizione degli obiettivi del percorso, non una promessa di risultato.</span>} items={[
-        { t: "Un'identità riconoscibile", d: "Smetti di essere «una delle tante»: chi ti trova capisce subito chi sei e cosa fai di diverso." },
-        { t: "Un'agenda più prevedibile", d: "Si lavora per passare dal «chissà se questo mese va bene» a richieste regolari, da clienti che scegli tu." },
-        { t: "Vendere senza sentirti venditrice", d: "Ti insegno il mio modo di comunicare il tuo valore, non un copione." },
-        { t: "Meno lavoro gratis", d: "Sconti, omaggi e pacchetti regalati: si impara a farsi pagare per il valore che dai." },
-        { t: "Instagram e TikTok che lavorano per te", d: "Due canali che continuano a portare richieste anche quando sei in trattamento." },
-        { t: "Più libertà di scelta", d: "Non «più follower»: più richieste in DM, più prenotazioni e più scelta su chi far entrare nel tuo studio e a che prezzo." },
+      <Outcomes n="03" label="Cosa cambia" title="Cosa *cambia*, per te." cols={3} note={<span className="text-xs">Cosa si lavora per ottenere, non una promessa di risultato: ogni situazione di partenza è diversa.</span>} items={[
+        { t: "Un nome riconoscibile", d: "Smetti di essere «una delle tante»: chi ti trova capisce subito chi sei e cosa fai di diverso." },
+        { t: "Ti fai scegliere", d: "Le persone ti cercano per come lavori, non per quanto costi." },
+        { t: "Prezzi giusti", d: "Smetti di lavorare gratis tra sconti e omaggi, e ti fai pagare per il valore che dai." },
+        { t: "Un'agenda più piena", d: "Dal «chissà se questo mese va bene» a richieste più regolari, da clienti che scegli tu." },
+        { t: "Clienti che tornano", d: "Chi è già stato da te ha un motivo per tornare e per parlare di te." },
+        { t: "Meno ansia", d: "Sai dove stai andando e perché. Non sei più da sola a decidere." },
       ]} />
 
-      <DetailSteps n="03" label="Le tre fasi" title="Fondamenta, trazione, *agenda piena*." bg="" cols={3} items={[
-        { t: "Mesi 1–2 · Fondamenta", a: "Posizionamento personale, identità visiva, ottimizzazione completa di Instagram e TikTok. Include l'esercizio guidato sulla Scala dei Valori.", b: "Alla fine di questa fase il tuo profilo è pronto a lavorare." },
-        { t: "Mesi 3–4 · Trazione", a: "Strategia di contenuto, Reels e TikTok ricorrenti, primo flusso costante di richieste in DM. Si impara a parlare al pubblico giusto e a farsi notare.", b: "Un flusso più regolare di persone interessate." },
-        { t: "Mesi 5–6 · Riempire l'agenda", a: "Conversione delle richieste in clienti paganti, fidelizzazione, sistemi di passaparola digitale e recensioni.", b: "L'obiettivo: un'agenda più piena e prevedibile." },
-      ]} />
+      <section className="section bg-blush/30">
+        <div className="wrap grid gap-6 md:grid-cols-2">
+          <Reveal><div className="rounded-3xl bg-ivory p-8 md:p-10 h-full"><h3 className="font-display text-3xl">È per te se…</h3><ul className="mt-5 space-y-2 text-stone"><li>✓ hai già esperienza nel benessere e vuoi far crescere un'attività seria;</li><li>✓ sei disposta a metterci la faccia;</li><li>✓ hai già provato da sola e sei stanca di risultati che non arrivano;</li><li>✓ vuoi qualcuno accanto solo per te, non un corso da guardare quando capita.</li></ul></div></Reveal>
+          <Reveal delay={0.1}><div className="section-dark rounded-3xl p-8 md:p-10 h-full"><h3 className="font-display text-3xl">Non è per te se…</h3><ul className="mt-5 space-y-2 text-ivory/70"><li>✕ cerchi una soluzione «automatica», senza metterci del tuo;</li><li>✕ non vuoi comparire sui social;</li><li>✕ vuoi tutto e subito;</li><li>✕ cerchi il prezzo più basso, non il percorso più efficace.</li></ul></div></Reveal>
+        </div>
+      </section>
 
       <section id="risultati" className="section scroll-mt-28">
         <div className="wrap">
           <Label n="04" t="Risultati" />
-          <Heading text="I risultati di chi ha fatto il percorso, *raccontati* da loro." className="text-5xl md:text-6xl max-w-4xl" />
-          <p className="mt-6 text-xs text-stone max-w-2xl">Risultati individuali, riferiti a singole allieve: non sono garantiti e non rappresentano un risultato medio. Dipendono dalla situazione di partenza e dall'impegno di ciascuna.</p>
+          <Heading text="I risultati di chi ha lavorato con me, *raccontati* da loro." className="text-5xl md:text-6xl max-w-4xl" />
+          <p className="mt-6 text-xs text-stone max-w-2xl">Risultati individuali, riferiti a singole persone: non sono garantiti e non rappresentano un risultato medio. Dipendono dalla situazione di partenza e dall'impegno di ciascuno.</p>
           <div className="mt-16"><TestimonialWall max={9} /></div>
           <div className="mt-16"><TrustBar /></div>
         </div>
       </section>
 
-      <section className="section bg-blush/30">
-        <div className="wrap grid gap-6 md:grid-cols-2">
-          <Reveal><div className="rounded-3xl bg-ivory p-8 md:p-10 h-full"><h3 className="font-display text-3xl">È per te se…</h3><ul className="mt-5 space-y-2 text-stone"><li>✓ hai già un minimo di esperienza come operatrice e vuoi far crescere un'attività seria;</li><li>✓ sei disposta a metterci la faccia sui social: video, volto, voce, non solo grafiche;</li><li>✓ hai già provato a postare «a caso» e sei stanca di risultati che non arrivano;</li><li>✓ vuoi un affiancamento vero, con compiti settimanali, non solo un corso da guardare quando capita.</li></ul></div></Reveal>
-          <Reveal delay={0.1}><div className="section-dark rounded-3xl p-8 md:p-10 h-full"><h3 className="font-display text-3xl">Non è per te se…</h3><ul className="mt-5 space-y-2 text-ivory/70"><li>✕ cerchi una soluzione «automatica», senza metterci tempo ogni settimana;</li><li>✕ non vuoi comparire sui social (il metodo si basa su un'identità personale riconoscibile);</li><li>✕ cerchi il prezzo più basso possibile, non il percorso più efficace.</li></ul></div></Reveal>
-        </div>
-      </section>
-
-      <section id="candidatura" className="section scroll-mt-28">
-        <div className="wrap grid gap-10 lg:grid-cols-2 items-center">
-          <div>
-            <Label n="05" t="Perché i posti sono limitati" />
-            <Heading text="*8 posti* per ogni trimestre." className="text-5xl md:text-7xl" />
-          </div>
-          <Reveal>
-            <p className="text-lg text-stone">Sold Out non è un corso scalabile: è mentorship 1:1. Ogni partecipante ha una call settimanale dedicata con me e supporto WhatsApp diretto, e il numero di persone che posso seguire in parallelo è limitato dal tempo reale che posso dedicare a ciascuna. Quando i posti sono esauriti, le iscrizioni chiudono fino al trimestre successivo.</p>
-            <p className="mt-4 text-sm text-stone"><Tbc>posti ancora disponibili nel trimestre in corso</Tbc></p>
-            <div className="mt-8 flex flex-wrap gap-4"><Link href="/call-orientamento" className="btn btn-primary">Parliamo del tuo salto di livello <span className="arr">→</span></Link></div>
-          </Reveal>
-        </div>
-      </section>
-
-      <Steps n="06" label="I prossimi passi" title="Come *si parte*." items={[
-        { t: "Mi scrivi", d: "Rispondi dal sito o scrivimi su WhatsApp per confermare il tuo posto." },
-        { t: "Audit iniziale", d: "Fissiamo la data dell'audit di 90 minuti." },
-        { t: "Partiamo insieme", d: "Se ha senso per entrambe, definiamo come procedere e ricevi l'accesso immediato al Kit Pronto." },
+      <Steps n="05" label="Come si parte" title="Si parte *da una call*." dark items={[
+        { t: "Prenoti la call", d: "Scegli il giorno che ti va bene. È gratuita e in videochiamata." },
+        { t: "Ci conosciamo", d: "Mi racconti cosa fai, per chi e dove vuoi arrivare." },
+        { t: "Ti spiego tutto", d: "Come funziona, i tempi e l'investimento: te lo dico in call, chiaro." },
+        { t: "Decidi tu", d: "Se vediamo che è il percorso giusto, partiamo insieme." },
       ]} />
 
       <ReviewsSection />
 
-      <Objections n="07" items={[
-        { t: "Non mi piace espormi in video", d: "Il metodo si basa su un'identità personale riconoscibile, quindi serve metterci faccia e voce. All'inizio è normale sentirsi impacciate: si comincia con video brevi e si migliora di settimana in settimana. Se proprio non è per te, meglio dirselo prima." },
-        { t: "Costa più di quanto posso spendere ora", d: "Capisco. Ne parliamo in call, senza pressione. C'è anche il Metodo A.G.E.N.D.A. come primo passo." },
-        { t: "Non sono brava con la tecnologia", d: "Per questo piattaforma, landing page e prodotto digitale li facciamo noi: zero stress tecnico." },
-        { t: "E se non funziona per me?", d: "Ne parliamo in call prima di partire: se vedo che non fa per te, te lo dico. Non prometto risultati economici, che nessuno può garantire." },
-      ]} />
-
       <Faq id="domande" items={[
-        { q: "Che cos'è il Metodo Sold Out?", a: "È la mia mentorship 1:1 di 6 mesi per operatrici del benessere: una call a settimana con me, la revisione dei tuoi contenuti, e landing page, prodotto digitale e piattaforma fatti al posto tuo." },
-        { q: "Cosa cambia rispetto al Metodo A.G.E.N.D.A.?", a: "A.G.E.N.D.A. è il sistema completo con affiancamento. Sold Out è il massimo affiancamento: una call a settimana, revisione dei contenuti e servizi fatti dal mio team." },
-        { q: "Devo mostrarmi sui social?", a: "Sì. Il metodo si basa su un'identità personale riconoscibile: video, volto e voce, non solo grafiche." },
-        { q: "Quanto tempo richiede?", a: <>Serve tempo ogni settimana: la call, i compiti e i contenuti. <Tbc>ore settimanali consigliate</Tbc></>, plain: "Serve tempo ogni settimana per la call, i compiti e i contenuti." },
-        { q: "Perché solo 8 posti?", a: "Perché è mentorship 1:1: ogni persona ha una call settimanale e supporto diretto, e il mio tempo reale è limitato." },
-        { q: "Il teambuilding è incluso nel prezzo?", a: "La giornata dal vivo è inclusa. Restano esclusi i costi di viaggio e di soggiorno." },
-        { q: "Quali risultati posso aspettarmi?", a: "Non si garantiscono risultati economici: dipendono dalla situazione di partenza e dall'impegno. Il percorso dà metodo, strumenti e affiancamento." },
+        { q: "Che cos'è Sold Out?", a: "È il mio percorso più esclusivo: 6 mesi di mentoring completamente individuale, io e te a tu per tu, sulla tua attività." },
+        { q: "Perché è così esclusivo?", a: "Perché è tutto su misura e lavoro io con te, personalmente. Per farlo bene seguo poche persone alla volta." },
+        { q: "Come funziona nel dettaglio?", a: "Te lo spiego in call: come lavoriamo, i tempi e cosa facciamo insieme. Prima voglio capire dove sei e dove vuoi arrivare." },
+        { q: "Quanto costa?", a: "Te lo dico in call, dopo aver capito se è il percorso giusto per te." },
+        { q: "Posso entrare direttamente in Sold Out?", a: <>Sì, se in call vediamo che fa per te. Di solito ci si arriva dopo il <Link href="/percorsi/metodo-agenda" className="ulink">Metodo A.G.E.N.D.A.</Link>, ma non è obbligatorio.</>, plain: "Sì, se in call vediamo che fa per te. Di solito ci si arriva dopo il Metodo A.G.E.N.D.A., ma non è obbligatorio." },
+        { q: "Che differenza c'è con il Metodo A.G.E.N.D.A.?", a: "Il Metodo A.G.E.N.D.A. è un affiancamento di gruppo, con altri colleghi e io che vi guido. Sold Out è completamente individuale: il mio percorso più esclusivo." },
+        { q: "Devo mostrarmi sui social?", a: "Sì. Le persone scelgono te, quindi serve metterci la faccia. All'inizio è normale sentirsi impacciati: si migliora strada facendo." },
       ]} />
-      <CtaBand />
+      <CtaBand title="Se senti che è il momento *di fare il salto*, parliamone." />
     </>
   );
 }
