@@ -16,7 +16,7 @@ I punti segnati `[DA CONFERMARE]` oggi si vedono sul sito come riquadri trattegg
 
 ### Decisioni sul metodo
 - Acronimo A.G.E.N.D.A.: la copertina della guida dice Attira, Guida, Educa, Nutri, Decidi, Acquisisci; il sito dice Attrazione, Generazione fiducia, Esposizione, Nutrimento, Differenziazione, Automazione. Quale tengo?
-- Garanzia: Metodo A.G.E.N.D.A. e Metodo Rita Dolbakian = "soddisfatti o rimborsati per tutta la durata"; Sold Out = "Primi 2 mesi". Da confermare e far scrivere le condizioni definitive a un legale (rimborso integrale o al netto dei bonus? soglia di partecipazione? entro quanti giorni dalla fine?).
+- Garanzia: tolta da tutto il sito (decisione di Rita del 9/12/2026: le garanzie le gestisce lei in call conoscitiva, sul sito non si scrive nulla). Resta solo il recesso di legge di 14 giorni.
 
 ### Formazione certificata e Metodo Rita Dolbakian
 - Tipo di attestato (es. "Attestato RD Academy"), ente, eventuale ente certificatore, dicitura esatta e validità.

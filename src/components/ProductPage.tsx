@@ -13,7 +13,7 @@ export type ProductProps = {
   solutionTitle: string; solution: ReactNode; benefits: Item[];
   forWho: string[]; notForWho?: string[];
   bonus?: { t: string; d: ReactNode };
-  guarantee: ReactNode; comingSoon?: boolean; faq: QA[]; description: string; extra?: ReactNode;
+  guarantee?: ReactNode; comingSoon?: boolean; faq: QA[]; description: string; extra?: ReactNode;
 };
 
 export function CheckoutButton({ href, children, className = "btn btn-primary" }: { href: string; children: ReactNode; className?: string }) {
@@ -94,7 +94,7 @@ export function ProductPage(p: ProductProps) {
               {p.value && <p className="mt-2 text-sm text-stone">Valore del manuale: {p.value}</p>}
               {p.bonus && <p className="mt-6 text-stone"><strong className="text-ink">Bonus: {p.bonus.t}.</strong> {p.bonus.d}</p>}
               <div className="mt-8 flex justify-center"><CheckoutButton href={p.checkout}>{p.cta}</CheckoutButton></div>
-              <p className="mt-6 text-sm text-stone">{p.guarantee}</p>
+              {p.guarantee && <p className="mt-6 text-sm text-stone">{p.guarantee}</p>}
               <p className="mt-2 text-xs text-stone">Il pagamento avviene su una pagina di checkout sicura. Descrizione del prodotto, non promessa di risultato.</p>
             </>
           )}

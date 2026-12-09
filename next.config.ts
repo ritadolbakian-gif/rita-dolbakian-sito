@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/rimborsi", destination: "/termini#recesso", permanent: true },
       { source: "/percorsi/wellness-mastery", destination: "/percorsi/sold-out", permanent: true },
       // privacy e cookie ora sono su iubenda: i vecchi link (email, social, Google) portano lì
       { source: "/privacy", destination: "https://www.iubenda.com/privacy-policy/59136129", permanent: false },

@@ -21,7 +21,7 @@ export default function SoldOut() {
         <Link href="/call-orientamento" className="btn btn-ghost">Prima parliamone</Link>
       </PageHero>
 
-      <PageNav items={[{ id: "risultati", t: "Risultati" }, { id: "garanzia", t: "Garanzia" }, { id: "candidatura", t: "Posti" }, { id: "domande", t: "Domande" }]} cta={{ href: "/call-orientamento", label: "Prenota la call" }} />
+      <PageNav items={[{ id: "risultati", t: "Risultati" }, { id: "candidatura", t: "Posti" }, { id: "domande", t: "Domande" }]} cta={{ href: "/call-orientamento", label: "Prenota la call" }} />
 
       <section className="section pt-12">
         <div className="wrap grid gap-14 lg:grid-cols-2">
@@ -82,20 +82,10 @@ export default function SoldOut() {
         </div>
       </section>
 
-      <section id="garanzia" className="section-dark section scroll-mt-28">
-        <div className="wrap max-w-4xl">
-          <Label n="05" t="La garanzia Sold Out" />
-          <Heading text="Garanzia «Primi 2 mesi»." className="text-5xl md:text-7xl" />
-          <p className="mt-8 text-xl text-ivory/85">Se nei primi 2 mesi segui le mie indicazioni, frequenti tutte le call, completi i compiti settimanali, applichi le revisioni al tuo profilo e non vedi nessun miglioramento concreto sul tuo Instagram (più visualizzazioni, più follower in target, prime richieste in DM), ti restituisco l'intero investimento.</p>
-          <p className="mt-6 font-display text-3xl">Senza domande. Senza giustificazioni. Senza paragrafi nascosti.</p>
-          <p className="mt-6 text-sm text-ivory/55">La garanzia contrattuale non sostituisce il diritto di recesso previsto dalla legge, per cui vedi la pagina <Link href="/rimborsi" className="ulink">Recesso e rimborsi</Link>. La partecipazione alle call e lo svolgimento dei compiti risultano dai registri di Zoom e della piattaforma. <Tbc>condizioni contrattuali definitive della garanzia</Tbc></p>
-        </div>
-      </section>
-
-      <section id="candidatura" className="section bg-blush/30 scroll-mt-28">
+      <section id="candidatura" className="section scroll-mt-28">
         <div className="wrap grid gap-10 lg:grid-cols-2 items-center">
           <div>
-            <Label n="06" t="Perché i posti sono limitati" />
+            <Label n="05" t="Perché i posti sono limitati" />
             <Heading text="*8 posti* per ogni trimestre." className="text-5xl md:text-7xl" />
           </div>
           <Reveal>
@@ -106,7 +96,7 @@ export default function SoldOut() {
         </div>
       </section>
 
-      <Steps n="07" label="I prossimi passi" title="Come *si parte*." items={[
+      <Steps n="06" label="I prossimi passi" title="Come *si parte*." items={[
         { t: "Mi scrivi", d: "Rispondi dal sito o scrivimi su WhatsApp per confermare il tuo posto." },
         { t: "Audit iniziale", d: "Fissiamo la data dell'audit di 90 minuti." },
         { t: "Partiamo insieme", d: "Se ha senso per entrambe, definiamo come procedere e ricevi l'accesso immediato al Kit Pronto." },
@@ -114,11 +104,11 @@ export default function SoldOut() {
 
       <ReviewsSection />
 
-      <Objections n="08" items={[
+      <Objections n="07" items={[
         { t: "Non mi piace espormi in video", d: "Il metodo si basa su un'identità personale riconoscibile, quindi serve metterci faccia e voce. All'inizio è normale sentirsi impacciate: si comincia con video brevi e si migliora di settimana in settimana. Se proprio non è per te, meglio dirselo prima." },
         { t: "Costa più di quanto posso spendere ora", d: "Capisco. Ne parliamo in call, senza pressione. C'è anche il Metodo A.G.E.N.D.A. come primo passo." },
         { t: "Non sono brava con la tecnologia", d: "Per questo piattaforma, landing page e prodotto digitale li facciamo noi: zero stress tecnico." },
-        { t: "E se non funziona per me?", d: "C'è la garanzia «Primi 2 mesi». Non prometto risultati economici, che nessuno può garantire." },
+        { t: "E se non funziona per me?", d: "Ne parliamo in call prima di partire: se vedo che non fa per te, te lo dico. Non prometto risultati economici, che nessuno può garantire." },
       ]} />
 
       <Faq id="domande" items={[
@@ -126,7 +116,6 @@ export default function SoldOut() {
         { q: "Cosa cambia rispetto al Metodo A.G.E.N.D.A.?", a: "A.G.E.N.D.A. è il sistema completo con affiancamento. Sold Out è il massimo affiancamento: una call a settimana, revisione dei contenuti e servizi fatti dal mio team." },
         { q: "Devo mostrarmi sui social?", a: "Sì. Il metodo si basa su un'identità personale riconoscibile: video, volto e voce, non solo grafiche." },
         { q: "Quanto tempo richiede?", a: <>Serve tempo ogni settimana: la call, i compiti e i contenuti. <Tbc>ore settimanali consigliate</Tbc></>, plain: "Serve tempo ogni settimana per la call, i compiti e i contenuti." },
-        { q: "C'è una garanzia?", a: "Sì, la garanzia «Primi 2 mesi»: se segui le indicazioni, frequenti le call, completi i compiti e applichi le revisioni e non vedi nessun miglioramento concreto, ti restituisco l'investimento." },
         { q: "Perché solo 8 posti?", a: "Perché è mentorship 1:1: ogni persona ha una call settimanale e supporto diretto, e il mio tempo reale è limitato." },
         { q: "Il teambuilding è incluso nel prezzo?", a: "La giornata dal vivo è inclusa. Restano esclusi i costi di viaggio e di soggiorno." },
         { q: "Quali risultati posso aspettarmi?", a: "Non si garantiscono risultati economici: dipendono dalla situazione di partenza e dall'impegno. Il percorso dà metodo, strumenti e affiancamento." },

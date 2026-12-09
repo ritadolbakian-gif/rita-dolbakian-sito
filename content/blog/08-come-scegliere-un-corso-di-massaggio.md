@@ -110,7 +110,7 @@ Guarda oltre il prezzo di copertina.
 - Il prezzo comprende **materiali, esami, attestato, supporto**?
 - Ci sono **costi extra** (viaggi, strumenti, oli, lettino, assicurazione)?
 - È possibile pagare **a rate**? Con quali condizioni?
-- Esiste una **garanzia o una politica di rimborso** chiara e scritta?
+- Le **condizioni di recesso e rimborso** sono chiare e scritte?
 
 Un prezzo molto basso non è per forza un cattivo segno, né un prezzo alto è una garanzia. Quello che conta è il rapporto tra ciò che ricevi e ciò che ti serve per il tuo obiettivo.
 

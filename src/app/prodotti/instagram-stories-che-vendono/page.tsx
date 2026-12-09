@@ -76,7 +76,6 @@ export default function Page() {
       }
       forWho={["Sei massaggiatrice, fisioterapista, osteopata o professionista del benessere.", "Non sai cosa pubblicare nelle Stories.", "Non ami mostrarti in video.", "Vuoi un metodo pratico, senza perdere tempo."]}
       bonus={{ t: "consulenza gratuita", d: "Analisi del tuo profilo Instagram." }}
-      guarantee="Garanzia 14 giorni: provalo senza rischi. Se non fa per te, scrivici entro 14 giorni e ti rimborsiamo."
       description="Manuale operativo per usare le Stories di Instagram e portare le follower a prenotare."
       faq={[
         { q: "Devo mostrarmi in video?", a: "No. Il manuale è pensato anche per chi non ama stare davanti alla fotocamera." },
@@ -87,7 +86,6 @@ export default function Page() {
         { q: "Posso leggerlo dal telefono?", a: "Sì. È un PDF: lo leggi da telefono, tablet o computer." },
         { q: "Come funziona la consulenza gratuita?", a: <>Trovi il link per prenotarla dentro il manuale. Puoi anche prenotarla subito dalla pagina <Link href="/call-orientamento" className="ulink">Prenota la tua call gratuita</Link>.</>, plain: "Trovi il link per prenotarla dentro il manuale, oppure dalla pagina Prenota la tua call gratuita del sito." },
         { q: "Ricevo la fattura?", a: "Sì. La ricevi via email, all'indirizzo che indichi al momento del pagamento." },
-        { q: "Cosa succede se non fa per me?", a: <>Hai 14 giorni di garanzia: scrivi a <a href="mailto:rita.dolbakian@rdacademy.it" className="ulink">rita.dolbakian@rdacademy.it</a> e ricevi il rimborso.</>, plain: "Hai 14 giorni di garanzia: scrivi a rita.dolbakian@rdacademy.it e ricevi il rimborso." },
         { q: "Mi garantisci dei risultati?", a: "No. Ti do un metodo pratico: i risultati dipendono dalla tua situazione di partenza e da quanto lo applichi." },
       ]}
     />

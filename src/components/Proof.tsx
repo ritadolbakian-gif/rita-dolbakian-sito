@@ -110,7 +110,7 @@ export function TrustBar({ items }: { items?: { t: string; d: string }[] }) {
   const list = items ?? [
     { t: "Una call con me", d: "In videochiamata, gratuita, fino a un'ora." },
     { t: "Poche persone alla volta", d: "Così posso seguire ognuna con attenzione." },
-    { t: "Soddisfatti o rimborsati", d: "Per tutta la durata del percorso, se partecipi e svolgi le attività." },
+    { t: "Ti seguo io", d: "Dalla prima call fino alla fine del percorso." },
     { t: "Niente promesse di guadagno", d: "Ti do un metodo e un affiancamento. I risultati dipendono anche da te." },
   ];
   return (

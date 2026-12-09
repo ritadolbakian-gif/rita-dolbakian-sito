@@ -9,7 +9,7 @@ import { TrustBar, RatingLd } from "@/components/Proof";
 import { TestimonialWall } from "@/components/TestimonialWall";
 import { GuideForm } from "@/components/GuideForm";
 import { Faq } from "@/components/Ui";
-import { GuaranteeBand, InfluencerCollage } from "@/components/Sections";
+import { InfluencerCollage } from "@/components/Sections";
 import { getPublished } from "@/lib/blog";
 
 const Label = ({ n, t }: { n?: string; t: string }) => <p className="eyebrow mb-6 flex items-center gap-3"><span className="inline-block h-px w-8 bg-rose" />{n ? `${n} — ` : ""}{t}</p>;
@@ -25,12 +25,12 @@ export default function Home() {
       <section className="section pt-8">
         <div className="wrap">
           <Label n="01" t="Le due strade" />
-          <Heading text="Vuoi *più clienti* o imparare al tuo ritmo?" className="text-5xl md:text-7xl max-w-3xl" />
-          <Reveal delay={0.15}><p className="mt-5 text-lg text-stone max-w-xl">Una strada è l'affiancamento con me, passo passo. L'altra è l'Accademia Online: i corsi che segui quando vuoi. Scegli quella che ti somiglia oggi: l'altra ti aspetta.</p></Reveal>
+          <Heading text="Vuoi *più clienti*? Oppure imparare *nuovi protocolli* di massaggio?" className="text-5xl md:text-7xl max-w-3xl" />
+          <Reveal delay={0.15}><p className="mt-5 text-lg text-stone max-w-xl">Con il Metodo A.G.E.N.D.A. ti affianco io per riempire l'agenda. Con l'Accademia RD Method impari i miei protocolli di massaggio online, al tuo ritmo.</p></Reveal>
           <div className="mt-14 grid gap-6 md:grid-cols-2">
             {[
-              { icon: "🌸", k: "Lavoro nel benessere e voglio più clienti", cta: "Guarda come funziona il Metodo", t: "Metodo A.G.E.N.D.A.", d: "Ti insegno a farti trovare online da chi cerca un massaggio vicino a te, e a far tornare chi è già stata da te. Si comincia con una call con me.", href: "/percorsi/metodo-agenda", slot: "Rita al lavoro in studio", id: "path-agenda", art: "orbs" as const, dark: true },
-              { icon: "💻", k: "Voglio imparare dai corsi, quando voglio", cta: "Scopri i corsi", t: "Accedi all'Accademia Online", d: "Tutti i miei corsi e percorsi in un unico posto: li segui online, al tuo ritmo, e metti in pratica da subito. Scegli quello giusto per te e inizia quando vuoi.", href: "/corsi", slot: "Rita al computer nel suo studio", id: "path-corsi", art: "stones" as const, dark: false },
+              { icon: "🌸", k: "Lavoro nel benessere e voglio più clienti", cta: "Guarda come funziona il Metodo", t: "Metodo A.G.E.N.D.A.", d: "Ti insegno a farti trovare sui social, a farti scegliere e a far tornare chi è già stata da te. Si comincia con una call con me.", href: "/percorsi/metodo-agenda", slot: "Rita al lavoro in studio", id: "path-agenda", art: "orbs" as const, dark: true },
+              { icon: "💻", k: "Voglio imparare nuovi protocolli di massaggio", cta: "Scopri l'Accademia", t: "Accademia RD Method", d: "I miei protocolli di massaggio in corsi online. Il primo è FlowShape, il drenante: lo segui al tuo ritmo e resta tuo per sempre.", href: "/percorsi/metodo-rita-dolbakian", slot: "Rita al computer nel suo studio", id: "path-corsi", art: "stones" as const, dark: false },
             ].map((c, i) => (
               <Reveal key={c.t} delay={i * 0.12}>
                 <Link href={c.href} className={`lift group block rounded-[1.75rem] p-5 md:p-6 h-full ${c.dark ? "section-dark" : "bg-blush/60"}`}>
@@ -55,7 +55,7 @@ export default function Home() {
         <div className="orb bg-rose/20 size-[30rem] -left-40 top-10" aria-hidden />
         <div className="wrap relative grid gap-14 lg:grid-cols-[1fr_1fr]">
           <div>
-            <Label n="02" t="Succede anche a te?" />
+            <Label n="03" t="Succede anche a te?" />
             <Heading text="Lavori tanto e l'agenda va a *ondate*?" className="text-4xl md:text-6xl" />
             <Reveal delay={0.2}><div className="mt-10 max-w-md"><Slot kind="foto" id="riconoscimento" label="Professionista pensierosa" ratio="4/3" art="orbs" /></div></Reveal>
           </div>
@@ -75,7 +75,7 @@ export default function Home() {
       {/* 03 */}
       <section className="section">
         <div className="wrap text-center max-w-4xl">
-          <Label n="03" t="Come si sceglie oggi" />
+          <Label n="04" t="Come si sceglie oggi" />
           <Heading text="Prima guardano. Poi confrontano. *E solo dopo* scrivono." className="text-5xl md:text-7xl" />
           <Reveal delay={0.2}><p className="mt-8 text-lg text-stone max-w-2xl mx-auto">Una persona sente parlare di te. Ti cerca. Trova un profilo fermo, una scheda senza foto, nessun prezzo. Non ti scrive. Non perché non sei brava: perché non ha capito. Il passaparola ti porta il nome. Il resto lo costruisci tu, e te lo mostro io.</p></Reveal>
         </div>
@@ -86,7 +86,7 @@ export default function Home() {
         <div className="wrap grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal><Slot kind="foto" id="rita-studio" label="Rita, ritratto in studio" ratio="4/5" art="leaf" /></Reveal>
           <div>
-            <Label n="04" t="Chi sono" />
+            <Label n="05" t="Chi sono" />
             <Heading text="Sono una massaggiatrice *prima* ancora che formatrice." className="text-5xl md:text-6xl" />
             <Reveal delay={0.15}>
               <div className="mt-8 space-y-4 text-lg text-stone max-w-xl">
@@ -102,7 +102,7 @@ export default function Home() {
       {/* 05 */}
       <section className="section">
         <div className="wrap">
-          <Label n="05" t="Come funziona" />
+          <Label n="06" t="Come funziona" />
           <Heading text="Tre passi per farti trovare e *scegliere*." className="text-5xl md:text-7xl max-w-4xl" />
           <div className="mt-14 grid gap-px bg-[var(--line)] md:grid-cols-3 border border-[var(--line)] rounded-3xl overflow-hidden">
             {[
@@ -127,7 +127,7 @@ export default function Home() {
       <section className="section-dark section overflow-hidden">
         <div className="orb bg-rose/20 size-[28rem] -right-40 bottom-0" aria-hidden />
         <div className="wrap relative">
-          <Label n="06" t="I percorsi" />
+          <Label n="07" t="I percorsi" />
           <Heading text="Quale percorso ti serve *adesso*?" className="text-5xl md:text-7xl max-w-4xl" />
           <Reveal>
             <Link href="/percorsi/metodo-agenda" className="lift zoom group mt-14 grid gap-8 rounded-[2rem] border border-rose/60 bg-ivory/[0.04] p-5 md:p-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
@@ -176,12 +176,10 @@ export default function Home() {
 
       <ReviewsSection />
 
-      <GuaranteeBand compact cta={{ href: "/percorsi", label: "Scegli il tuo percorso" }} />
-
       {/* 07 — Prove sociali */}
       <section className="section">
         <div className="wrap">
-          <Label n="07" t="Risultati" />
+          <Label n="08" t="Risultati" />
           <Heading text="Le storie di chi ha *cambiato* direzione." className="text-5xl md:text-7xl max-w-4xl" />
           <div className="mt-20">
             <p className="eyebrow mb-5">Messaggi veri, dalle allieve</p>
@@ -193,7 +191,7 @@ export default function Home() {
       {/* 08 — Fiducia */}
       <section className="section bg-blush/35">
         <div className="wrap">
-          <Label n="08" t="Da me" />
+          <Label n="09" t="Da me" />
           <Heading text="Cosa aspettarti *da me*." className="text-5xl md:text-7xl max-w-4xl" />
           <div className="mt-14"><TrustBar /></div>
           <div className="mt-6 grid gap-6 md:grid-cols-2">
@@ -222,7 +220,7 @@ export default function Home() {
         <div className="wrap grid gap-14 lg:grid-cols-[0.8fr_1.2fr] items-center">
           <Reveal><GuideBook className="w-[62%] max-w-[260px] mx-auto" /></Reveal>
           <div>
-            <Label n="09" t="Guida gratuita" />
+            <Label n="10" t="Guida gratuita" />
             <Heading text="Vuoi i *primi 10 clienti* online? Parti da qui." className="text-5xl md:text-6xl" />
             <p className="mt-5 text-lg text-stone max-w-xl">«Guida Metodo A.G.E.N.D.A.»: la guida pratica per cominciare dal punto giusto.</p>
             <div className="mt-8 max-w-xl"><GuideForm /></div>
@@ -237,7 +235,6 @@ export default function Home() {
         { q: "Devo già avere clienti o un seguito sui social?", a: "No. Serve avere una competenza nel benessere. Il resto lo costruiamo insieme." },
         { q: "Posso imparare a massaggiare partendo da zero?", a: "Sì. I corsi dell'Accademia RD Method sono pensati soprattutto per chi ha le basi, ma puoi partire anche da zero: ti alleni di più e usi le call con me per farti correggere." },
         { q: "Mi garantisci dei risultati?", a: "No, e diffido di chi lo fa. Ti do un metodo e un affiancamento. I risultati dipendono dalla tua situazione di partenza e dal tuo impegno." },
-        { q: "Posso cambiare idea dopo l'acquisto?", a: "Sì. Per i consumatori c'è il recesso di legge di 14 giorni. In più, su tutti i percorsi, c'è la garanzia soddisfatti o rimborsati per tutta la durata del percorso: a patto che tu partecipi (Zoom, eventi) e svolga le attività richieste." },
       ]} />
 
       {/* 11 — Blog */}

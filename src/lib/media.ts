@@ -79,8 +79,6 @@ export const MEDIA: Record<string, MediaItem> = {
   "percorsi-top": { src: "/media/rita-laptop.webp", alt: "Rita al computer nel suo studio", pos: "52% 35%" },
   "path-corsi": { src: "/media/rita-mani-accademia.webp", alt: "Rita Dolbakian accoglie tra le mani le mani di una persona: i corsi dell'Accademia Online", pos: "50% 50%" },
   "corsi-top": { src: "/media/rita-oli.webp", alt: "Rita nel suo studio, tra gli oli", pos: "50% 30%" },
-  "garanzia-testo": { src: "/media/garanzia-testo.webp", alt: "Rita Dolbakian con la mano sul cuore: Soddisfatti o rimborsati. Per tutto il percorso. Il rischio è mio.", pos: "50% 25%" },
-  "wm-garanzia": { src: "/media/wm-garanzia.webp", alt: "Rita Dolbakian con la mano sul cuore: il rischio è mio", pos: "50% 30%" },
   // CHI SONO: storia e galleria (foto reali)
   "story-bar": { src: "/media/rita-conversazione.webp", alt: "Rita Dolbakian durante una consulenza a quattr'occhi", pos: "62% 38%" },
   "story-bar-2": { src: "/media/rita-ritratto-camice.webp", alt: "Rita Dolbakian, ritratto in camice", pos: "50% 22%" },

@@ -1,4 +1,4 @@
-import { Outcomes, Steps, Objections, DetailSteps, GuaranteeBand, GuaranteeConditions } from "@/components/Sections";
+import { Outcomes, Steps, Objections, DetailSteps } from "@/components/Sections";
 import Link from "next/link";
 import { PageHero, Label, CtaBand, Faq, Tbc, JsonLd, courseLd } from "@/components/Ui";
 import { Heading, Reveal } from "@/components/Motion";
@@ -179,11 +179,7 @@ export default function MetodoAgenda() {
         </div>
       </section>
 
-      <GuaranteeBand />
-
-      <GuaranteeConditions n="12" id="garanzia" imageId="garanzia-testo" />
-
-      <Objections n="13" items={[
+      <Objections n="12" items={[
         { t: "Non ho tempo", d: "Il percorso è pensato per chi lavora già: pochi passi, fatti con regolarità, valgono più di una maratona." },
         { t: "Ho già provato altre cose e non ha funzionato", d: "Spesso mancava un ordine, non l'impegno. Si parte da quello che c'è già." },
         { t: "Ho paura di sembrare commerciale", d: "Non serve. Il metodo parte dall'ascolto, non dalla pressione." },
@@ -201,8 +197,7 @@ export default function MetodoAgenda() {
         { q: "Cosa devo preparare prima della call?", a: "Niente. Basta che tu abbia in mente cosa fai, per chi lavori e cosa non ti torna. Il resto lo vediamo insieme." },
         { q: "Quanto dura l'affiancamento?", a: "Il percorso dura 6 mesi, con 2 chiamate individuali al mese (12 in totale), chat 7 giorni su 7, community privata e Q&A bisettimanali." },
         { q: "Cosa succede se alla call capisco che non fa per me?", a: "Nessun problema, ci salutiamo così. E ti dico comunque da dove partirei." },
-        { q: "C'è una garanzia?", a: "Sì: soddisfatti o rimborsati per tutta la durata del percorso. La condizione è che tu partecipi agli incontri e svolga le attività richieste, e lo dimostri." },
-        { q: "Ci sono garanzie sul risultato economico?", a: "Nessuno può garantire guadagni o numero di clienti, e non lo faccio io. La garanzia riguarda la tua soddisfazione per il percorso. I risultati dipendono dalla tua situazione di partenza e dal tuo impegno." },
+        { q: "Ci sono garanzie sul risultato economico?", a: "Nessuno può garantire guadagni o numero di clienti, e non lo faccio io. I risultati dipendono dalla tua situazione di partenza e dal tuo impegno." },
       ]} />
       <CtaBand title="Se vuoi *ripartire*, comincia dalla call." />
     </>

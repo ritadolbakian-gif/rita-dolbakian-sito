@@ -12,7 +12,7 @@ import { CHECKOUT } from "@/lib/products";
 /**
  * Pagina di vendita del corso FlowShape (Accademia RD Method).
  * Testo approvato nel brain: «05. ACCADEMIA/materiali/Pagina di vendita FlowShape testo.md».
- * Prezzo (447 €) solo nel carrello GoHighLevel, non sulla pagina (scelta di Rita, 9/12). Niente garanzia (accesso immediato al contenuto digitale).
+ * Prezzo (447 €) solo nel carrello GoHighLevel, non sulla pagina (scelta di Rita, 9/12). Nessun rimborso (accesso immediato al contenuto digitale).
  */
 
 const PATH = "/corsi/massaggio-drenante-flowshape";

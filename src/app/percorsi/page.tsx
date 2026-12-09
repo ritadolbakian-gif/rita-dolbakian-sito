@@ -67,7 +67,6 @@ export default function Percorsi() {
 
       <Faq items={[
         { q: "Qual è la differenza tra Metodo A.G.E.N.D.A. e Metodo Sold Out?", a: "Il Metodo A.G.E.N.D.A. è il metodo e il primo percorso di affiancamento per ritrovare direzione e continuità. Metodo Sold Out è il passo successivo: il massimo affiancamento, a tu per tu con me, con pochi posti alla volta." },
-        { q: "C'è una garanzia?", a: "Sì. Per il Metodo A.G.E.N.D.A.: soddisfatti o rimborsati per tutta la durata, se partecipi agli incontri e svolgi le attività richieste. I corsi online dell'Accademia RD Method sono contenuti digitali con accesso immediato e non hanno garanzia. Per il Metodo Sold Out: la garanzia «Primi 2 mesi», con le condizioni indicate nella pagina." },
         { q: "Devo già lavorare nel benessere?", a: "Per A.G.E.N.D.A. e Metodo Sold Out sì: sono pensati per chi ha già una competenza. Per imparare i miei protocolli di massaggio c'è l'Accademia RD Method." },
         { q: "Da dove si comincia?", a: "Dalla guida gratuita o dalla call di orientamento. Da lì si capisce insieme quale percorso ha senso." },
       ]} />

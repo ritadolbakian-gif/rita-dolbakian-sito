@@ -8,7 +8,7 @@ export function Footer() {
       <div className="wrap mb-10 md:mb-14"><Image src="/media/logo-light.png" alt="Rita Dolbakian. Il tuo talento. Il tuo metodo. Più clienti." width={1971} height={537} className="w-56 sm:w-72 h-auto" /></div>
       <div className="wrap grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <p className="mt-4 max-w-sm text-ivory/65">Sono Rita: massaggiatrice e formatrice nel benessere da tredici anni.</p>
+          <p className="mt-4 max-w-sm text-ivory/65">Sono Rita: massaggiatrice dal 2013. Aiuto operatrici e operatori del benessere a riempire l'agenda.</p>
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
             <a className="flink" href={SITE.social.instagram} rel="noopener" target="_blank">Instagram</a>
             <a className="flink" href={SITE.social.youtube} rel="noopener" target="_blank">YouTube</a>
@@ -31,11 +31,10 @@ export function Footer() {
           <Link href="/termini" className="flink">Termini e condizioni</Link>
           <Link href="/regolamento-corsi" className="flink">Regolamento dei corsi</Link>
           <Link href="/pagamenti-rateali" className="flink">Pagamento a rate</Link>
-          <Link href="/rimborsi" className="flink">Recesso e rimborsi</Link>
         </nav>
       </div>
       <div className="wrap mt-16 border-t border-ivory/15 pt-6 text-xs text-ivory/50 space-y-1">
-        <p>© {new Date().getFullYear()} Rita Dolbakian Academy è un marchio di {COMPANY.name}</p>
+        <p>© {new Date().getFullYear()} RD Academy è un marchio di {COMPANY.name}</p>
         <p>{COMPANY.line.replace("RD SRL · ", "")} · Capitale sociale 2.000 €</p>
         <p>Le testimonianze riflettono esperienze individuali e non costituiscono garanzia di risultato.</p>
       </div>

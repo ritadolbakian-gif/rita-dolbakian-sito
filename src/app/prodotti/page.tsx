@@ -15,7 +15,6 @@ export default function Prodotti() {
       <Faq items={[
         { q: "Come ricevo i prodotti digitali?", a: "Subito dopo il pagamento, via email, insieme all'accesso all'area corsi con le istruzioni per scaricarli." },
         { q: "Per quanto tempo restano disponibili?", a: "Per sempre: li scarichi quando vuoi." },
-        { q: "C'è una garanzia?", a: "Sì: per Instagram Stories che vendono hai 14 giorni di garanzia. Se non fa per te, scrivi e ricevi il rimborso." },
         { q: "Ricevo la fattura?", a: "Sì. La ricevi via email, all'indirizzo che indichi al momento del pagamento." },
       ]} />
     </>

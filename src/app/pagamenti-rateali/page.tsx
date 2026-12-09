@@ -54,7 +54,7 @@ export default function PagamentiRateali() {
       <p><Tbc>verifica da parte del consulente legale dell'elenco dei diritti applicabili ai prodotti Pagodil e Pagolight</Tbc></p>
 
       <h2 id="rimborsi">5. Recesso e rimborsi se paghi a rate</h2>
-      <p>Il recesso dal corso e la garanzia «soddisfatti o rimborsati» valgono anche se paghi a rate. In quel caso restituiamo la somma alla società finanziaria, che interrompe le rate e ti rimborsa quanto hai già pagato secondo il suo contratto. Per fare più in fretta, avvisa anche la società finanziaria. Tutti i dettagli sono nella pagina <Link href="/rimborsi">Recesso, garanzia e rimborsi</Link>.</p>
+      <p>Il recesso dal corso vale anche se paghi a rate. In quel caso restituiamo la somma alla società finanziaria, che interrompe le rate e ti rimborsa quanto hai già pagato secondo il suo contratto. Per fare più in fretta, avvisa anche la società finanziaria. Tutti i dettagli sono nei <Link href="/termini#recesso">Termini e condizioni</Link>.</p>
 
       <h2 id="domande">6. Domande</h2>
       <h3>Pagare a rate costa di più?</h3>

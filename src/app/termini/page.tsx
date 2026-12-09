@@ -8,7 +8,7 @@ export const metadata = meta("Termini e condizioni di vendita", "Condizioni di v
 const toc = [
   { id: "ambito", t: "Chi vende e cosa si applica" }, { id: "definizioni", t: "Definizioni" }, { id: "servizi", t: "I servizi e cosa non sono" }, { id: "contratto", t: "Come si conclude il contratto" },
   { id: "prezzi", t: "Prezzi e fatturazione" }, { id: "pagamento", t: "Pagamento" }, { id: "rate", t: "Pagamento a rate con finanziaria" }, { id: "attivazione", t: "Attivazione e accesso" },
-  { id: "recesso", t: "Recesso e garanzia" }, { id: "presenza", t: "Corsi in presenza" }, { id: "online", t: "Corsi online" }, { id: "affiancamento", t: "Affiancamento 1:1" },
+  { id: "recesso", t: "Recesso" }, { id: "presenza", t: "Corsi in presenza" }, { id: "online", t: "Corsi online" }, { id: "affiancamento", t: "Affiancamento 1:1" },
   { id: "attestato", t: "L'attestato" }, { id: "obblighi", t: "Obblighi e salute" }, { id: "ip", t: "Diritti sui contenuti" }, { id: "responsabilita", t: "Responsabilità" },
   { id: "forza", t: "Cause di forza maggiore" }, { id: "reclami", t: "Reclami e controversie" }, { id: "legge", t: "Legge e foro" }, { id: "finali", t: "Disposizioni finali" },
 ];
@@ -18,7 +18,7 @@ export default function Termini() {
     <LegalPage eyebrow="Condizioni" title="Termini e condizioni *di vendita*." toc={toc}
       intro="Queste sono le condizioni che valgono quando acquisti un corso o un percorso da Rita Dolbakian Academy, online o in presenza, anche con pagamento a rate. Leggile prima di acquistare: ti diciamo cosa compri, quanto costa, come recedere e cosa succede se qualcosa non va.">
       <InBreve>
-        <p>Vendiamo formazione, non prestazioni sanitarie. Hai 14 giorni per recedere secondo il Codice del consumo e, su tutti i percorsi, c'è in più la garanzia commerciale «soddisfatti o rimborsati» per tutta la durata del percorso, per chi partecipa e svolge le attività richieste. Se paghi a rate con Pagodil, Pagolight o simili, il finanziamento è un contratto separato con la società finanziaria.</p>
+        <p>Vendiamo formazione, non prestazioni sanitarie. Se sei un consumatore hai 14 giorni per recedere, nei casi previsti dal Codice del consumo. Se paghi a rate con Pagodil, Pagolight o simili, il finanziamento è un contratto separato con la società finanziaria.</p>
       </InBreve>
 
       <h2 id="ambito">1. Chi vende e cosa si applica</h2>
@@ -59,7 +59,7 @@ export default function Termini() {
         <li><strong>RD SRL non è il finanziatore.</strong> Non concediamo finanziamenti e non svolgiamo attività di mediazione creditizia. Il contratto di finanziamento è un contratto separato, concluso direttamente tra te e la società finanziaria.</li>
         <li><strong>Leggi le condizioni prima di firmare.</strong> Importo, numero e importo delle rate, TAN, TAEG, spese, interessi e penali sono nelle «Informazioni europee di base sul credito ai consumatori» (SECCI) e nel contratto che la finanziaria deve consegnarti prima che tu ti vincoli (artt. 124 e seguenti del D.Lgs. 385/1993, TUB). Il costo totale del credito può essere superiore al prezzo del corso: verifica sempre il costo complessivo.</li>
         <li><strong>I tuoi diritti sul finanziamento.</strong> La legge ti riconosce, tra gli altri, il diritto di recedere dal contratto di credito nei termini previsti, di rimborsarlo in anticipo e, nei casi previsti per i contratti di credito collegati, di far valere nei confronti del finanziatore i problemi del servizio acquistato. I dettagli sono nel contratto e nella normativa del credito ai consumatori.</li>
-        <li><strong>Se recedi dall'acquisto.</strong> Quando eserciti il recesso o la garanzia «soddisfatti o rimborsati» su un corso pagato a rate, il rimborso passa dalla società finanziaria, secondo le sue procedure. Vedi la pagina <Link href="/rimborsi">Recesso, garanzia e rimborsi</Link>.</li>
+        <li><strong>Se recedi dall'acquisto.</strong> Quando eserciti il recesso su un corso pagato a rate, il rimborso passa dalla società finanziaria, secondo le sue procedure.</li>
         <li><strong>Dati.</strong> La finanziaria tratta i tuoi dati come titolare autonomo, con una propria informativa. Vedi l'<a target="_blank" rel="noopener" href="https://www.iubenda.com/privacy-policy/59136129">Informativa privacy</a>.</li>
       </ul>
       <p>Una descrizione semplice di come funziona è nella pagina <Link href="/pagamenti-rateali">Pagamento a rate</Link>. <Tbc>nome delle finanziarie convenzionate, importi minimi e massimi, eventuali costi per RD SRL non a carico del cliente</Tbc></p>
@@ -67,8 +67,8 @@ export default function Termini() {
       <h2 id="attivazione">8. Attivazione e accesso</h2>
       <p>I corsi online si attivano, di norma, subito dopo la conferma del pagamento (o dell'approvazione del finanziamento, se paghi a rate) con l'invio delle credenziali per l'<Link href="/area-privata">Area Privata</Link>. Le credenziali sono personali: non puoi cederle o condividerle. L'accesso dura <Tbc>durata dell'accesso per ciascun corso</Tbc>. I corsi in presenza partono nelle date e nelle sedi comunicate al momento dell'iscrizione.</p>
 
-      <h2 id="recesso">9. Recesso e garanzia «soddisfatti o rimborsati»</h2>
-      <p>Se sei un consumatore hai il <strong>diritto di recedere entro 14 giorni</strong> dalla conclusione del contratto, senza dare spiegazioni, nei casi e con le modalità previsti dagli artt. 52 e seguenti del Codice del consumo. Per i contenuti digitali e per i servizi, il diritto di recesso può essere limitato o escluso nei casi previsti dall'art. 59, se hai chiesto espressamente l'avvio immediato e hai ricevuto le informazioni e le conferme richieste. Tutti i percorsi prevedono inoltre una <strong>garanzia commerciale «soddisfatti o rimborsati» per tutta la durata del percorso</strong>, che si aggiunge ai tuoi diritti di legge senza ridurli. Per accedervi devi aver <strong>partecipato agli incontri su Zoom e agli eventi e svolto le attività richieste</strong>, e poterlo dimostrare: la presenza e le consegne risultano dai registri della piattaforma. Non è una garanzia di risultati economici. Le modalità, le condizioni e il modulo di recesso sono nella pagina <Link href="/rimborsi">Recesso, garanzia e rimborsi</Link>.</p>
+      <h2 id="recesso">9. Recesso</h2>
+      <p>Se sei un consumatore hai il <strong>diritto di recedere entro 14 giorni</strong> dalla conclusione del contratto, senza dare spiegazioni, nei casi e con le modalità previsti dagli artt. 52 e seguenti del Codice del consumo. Per i contenuti digitali e per i servizi, il diritto di recesso può essere limitato o escluso nei casi previsti dall'art. 59, se hai chiesto espressamente l'avvio immediato e hai ricevuto le informazioni e le conferme richieste. Per recedere basta comunicarcelo per iscritto ai recapiti indicati in questa pagina, entro i 14 giorni.</p>
 
       <h2 id="presenza">10. Corsi in presenza</h2>
       <ul>
@@ -117,7 +117,7 @@ export default function Termini() {
       <p>I contratti sono regolati dalla legge italiana. Per le controversie con i <strong>consumatori</strong> è competente, in modo inderogabile, il giudice del luogo di residenza o di domicilio del consumatore (art. 66-bis del Codice del consumo). Per i <strong>clienti business</strong> è competente in via esclusiva il Foro di <Tbc>Pistoia</Tbc>.</p>
 
       <h2 id="finali">20. Disposizioni finali</h2>
-      <p>Se una clausola fosse nulla o non applicabile, le altre restano valide. Possiamo aggiornare queste condizioni; si applicano a quelle in vigore al momento dell'acquisto. Le comunicazioni avvengono all'indirizzo email che ci hai fornito. Questa pagina riassume le informazioni precontrattuali richieste dall'art. 49 del Codice del consumo insieme alle pagine <Link href="/rimborsi">Recesso, garanzia e rimborsi</Link>, <Link href="/pagamenti-rateali">Pagamento a rate</Link>, <Link href="/regolamento-corsi">Regolamento dei corsi</Link> e <a target="_blank" rel="noopener" href="https://www.iubenda.com/privacy-policy/59136129">Privacy</a>.</p>
+      <p>Se una clausola fosse nulla o non applicabile, le altre restano valide. Possiamo aggiornare queste condizioni; si applicano a quelle in vigore al momento dell'acquisto. Le comunicazioni avvengono all'indirizzo email che ci hai fornito. Questa pagina riassume le informazioni precontrattuali richieste dall'art. 49 del Codice del consumo insieme alle pagine <Link href="/pagamenti-rateali">Pagamento a rate</Link>, <Link href="/regolamento-corsi">Regolamento dei corsi</Link> e <a target="_blank" rel="noopener" href="https://www.iubenda.com/privacy-policy/59136129">Privacy</a>.</p>
     </LegalPage>
   );
 }
