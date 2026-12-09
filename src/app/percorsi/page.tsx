@@ -8,13 +8,13 @@ import { Slot } from "@/components/Slot";
 import { meta } from "@/lib/seo";
 import { Crumbs } from "@/components/Crumbs";
 
-export const metadata = meta("Percorsi di formazione per il benessere", "Tutti i percorsi di Rita Dolbakian: Metodo A.G.E.N.D.A., Metodo Sold Out e Metodo Rita Dolbakian. Scopri da quale partire.", "/percorsi", "/media/hero-pensierosa.webp");
+export const metadata = meta("Percorsi di formazione per il benessere", "Tutti i percorsi di Rita Dolbakian: Metodo A.G.E.N.D.A., Metodo Sold Out e Accademia RD Method. Scopri da quale partire.", "/percorsi", "/media/hero-pensierosa.webp");
 
 export default function Percorsi() {
   return (
     <>
       <Crumbs trail={[["Percorsi", "/percorsi"]]} />
-      <PageHero dark bgId="hero-pensierosa" eyebrow="Percorsi" title="Quale percorso fa per *te*?" answer="Ho costruito due strade. Se lavori nel benessere e vuoi riempire l'agenda, ci sono il Metodo A.G.E.N.D.A. e, per il massimo affiancamento, il Metodo Sold Out. Se vuoi imparare a massaggiare o perfezionare la tecnica, c'è il Metodo Rita Dolbakian. Ti aiuto a capire da quale partire.">
+      <PageHero dark bgId="hero-pensierosa" eyebrow="Percorsi" title="Quale percorso fa per *te*?" answer="Ho costruito due strade. Se lavori nel benessere e vuoi riempire l'agenda, ci sono il Metodo A.G.E.N.D.A. e, per il massimo affiancamento, il Metodo Sold Out. Se vuoi imparare a massaggiare o perfezionare la tecnica, c'è l'Accademia RD Method. Ti aiuto a capire da quale partire.">
         <Link href="/call-orientamento" className="btn btn-primary">Prenota la call con me <span className="arr">→</span></Link>
         <a href="#orientamento" className="btn btn-ghost">Fai il test di 3 domande</a>
       </PageHero>
@@ -27,7 +27,7 @@ export default function Percorsi() {
             {[
               { id: "percorsi-agenda", t: "Metodo A.G.E.N.D.A.", d: "Ritrovi direzione e riempi l'agenda: ti insegno a farti scegliere online e a far tornare chi è già stata da te, con me al tuo fianco.", tag: "Per chi lavora nel benessere", href: "/percorsi/metodo-agenda", art: "orbs" as const, pts: ["Un'identità chiara e riconoscibile", "Più richieste, da clienti che scegli tu", "Con me accanto, passo passo"]  },
               { id: "percorsi-wm", t: "Metodo Sold Out", d: "Il massimo affiancamento, a tu per tu: lavoriamo insieme, da vicino, finché non diventi il riferimento del tuo territorio.", tag: "Il massimo affiancamento", href: "/percorsi/sold-out", art: "arch" as const, pts: ["Seguita da vicino, poche alla volta", "Da «brava ma invisibile» a riferimento", "Le allieve raccontano agende piene e mesi sold out"] },
-              { id: "percorsi-rd", t: "Metodo Rita Dolbakian", d: "Impari a massaggiare e perfezioni la tecnica, con mani sicure e tocco consapevole.", tag: "Per le tue mani", href: "/percorsi/metodo-rita-dolbakian", art: "stones" as const, pts: ["Online e in presenza", "Tecnica e ascolto del tocco", "Si può partire da zero"] },
+              { id: "percorsi-rd", t: "Accademia RD Method", d: "Impari i miei protocolli di massaggio, uno per corso, a partire dal drenante FlowShape.", tag: "Per le tue mani", href: "/percorsi/metodo-rita-dolbakian", art: "stones" as const, pts: ["Corsi online, un protocollo per corso", "2 call individuali con me", "Accesso per sempre"] },
             ].map((c, i) => (
               <Reveal key={c.t} delay={i * 0.1}>
                 <Link href={c.href} className="lift zoom group block rounded-3xl border border-[var(--line)] bg-ivory p-4 h-full">
@@ -67,8 +67,8 @@ export default function Percorsi() {
 
       <Faq items={[
         { q: "Qual è la differenza tra Metodo A.G.E.N.D.A. e Metodo Sold Out?", a: "Il Metodo A.G.E.N.D.A. è il metodo e il primo percorso di affiancamento per ritrovare direzione e continuità. Metodo Sold Out è il passo successivo: il massimo affiancamento, a tu per tu con me, con pochi posti alla volta." },
-        { q: "C'è una garanzia?", a: "Sì. Per Metodo A.G.E.N.D.A. e Metodo Rita Dolbakian: soddisfatti o rimborsati per tutta la durata, se partecipi agli incontri e svolgi le attività richieste. Per il Metodo Sold Out: la garanzia «Primi 2 mesi», con le condizioni indicate nella pagina." },
-        { q: "Devo già lavorare nel benessere?", a: "Per A.G.E.N.D.A. e Metodo Sold Out sì: sono pensati per chi ha già una competenza. Per imparare a massaggiare c'è il Metodo Rita Dolbakian." },
+        { q: "C'è una garanzia?", a: "Sì. Per il Metodo A.G.E.N.D.A.: soddisfatti o rimborsati per tutta la durata, se partecipi agli incontri e svolgi le attività richieste. I corsi online dell'Accademia RD Method sono contenuti digitali con accesso immediato e non hanno garanzia. Per il Metodo Sold Out: la garanzia «Primi 2 mesi», con le condizioni indicate nella pagina." },
+        { q: "Devo già lavorare nel benessere?", a: "Per A.G.E.N.D.A. e Metodo Sold Out sì: sono pensati per chi ha già una competenza. Per imparare i miei protocolli di massaggio c'è l'Accademia RD Method." },
         { q: "Da dove si comincia?", a: "Dalla guida gratuita o dalla call di orientamento. Da lì si capisce insieme quale percorso ha senso." },
       ]} />
       <CtaBand />

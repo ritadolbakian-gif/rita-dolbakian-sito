@@ -30,7 +30,7 @@ export default function Termini() {
         <li><strong>Professionista o cliente business:</strong> chi acquista per la propria attività (per esempio titolare di partita IVA).</li>
         <li><strong>Corso online:</strong> lezioni, materiali e strumenti messi a disposizione in modalità digitale.</li>
         <li><strong>Corso in presenza:</strong> lezione svolta dal vivo in una sede e in una data stabilite.</li>
-        <li><strong>Percorso:</strong> insieme di contenuti, incontri o affiancamento, come Metodo A.G.E.N.D.A., Metodo Sold Out e Metodo Rita Dolbakian.</li>
+        <li><strong>Percorso:</strong> insieme di contenuti, incontri o affiancamento, come Metodo A.G.E.N.D.A., Metodo Sold Out e i corsi dell'Accademia RD Method.</li>
       </ul>
 
       <h2 id="servizi">3. I servizi e cosa non sono</h2>
@@ -102,7 +102,7 @@ export default function Termini() {
       </ul>
 
       <h2 id="ip">15. Diritti sui contenuti</h2>
-      <p>Programmi, video, testi, schemi, materiali e marchi (compreso «Metodo A.G.E.N.D.A.», «Metodo Sold Out», «Metodo Rita Dolbakian» e «Rita Dolbakian Academy») sono di RD SRL o dei rispettivi titolari e sono protetti dalla normativa sul diritto d'autore e sui marchi. L'acquisto non trasferisce alcun diritto, salvo la licenza d'uso della sezione 11. <Tbc>stato della registrazione dei marchi</Tbc></p>
+      <p>Programmi, video, testi, schemi, materiali e marchi (compreso «Metodo A.G.E.N.D.A.», «Metodo Sold Out», «Accademia RD Method», «FlowShape» e «Rita Dolbakian Academy») sono di RD SRL o dei rispettivi titolari e sono protetti dalla normativa sul diritto d'autore e sui marchi. L'acquisto non trasferisce alcun diritto, salvo la licenza d'uso della sezione 11. <Tbc>stato della registrazione dei marchi</Tbc></p>
 
       <h2 id="responsabilita">16. Responsabilità</h2>
       <p>Nulla in queste condizioni esclude o limita la nostra responsabilità nei casi in cui la legge non lo consente, per esempio per dolo o colpa grave, per i danni alla persona o per i diritti inderogabili del consumatore. Per il resto: le tecniche e i consigli del corso vanno applicati con prudenza e sotto la tua responsabilità, nel rispetto della normativa che regola la tua attività; non rispondiamo dei risultati economici della tua attività né dell'uso che fai dei contenuti in modo difforme dalle indicazioni. Per i clienti business la responsabilità è limitata, nei limiti consentiti, all'importo pagato per il corso. <Tbc>polizza di responsabilità civile e coperture assicurative per i corsi in presenza</Tbc></p>

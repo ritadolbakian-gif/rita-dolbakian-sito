@@ -12,7 +12,7 @@ declare global { interface Window { fbq?: Fbq; _fbq?: Fbq } }
 const SPECIAL: Record<string, string> = {
   "/percorsi/metodo-agenda": "Metodo A.G.E.N.D.A.",
   "/percorsi/sold-out": "Metodo Sold Out",
-  "/percorsi/metodo-rita-dolbakian": "Metodo Rita Dolbakian",
+  "/percorsi/metodo-rita-dolbakian": "Accademia RD Method",
   "/percorsi": "Percorsi",
   "/corsi": "Corsi",
   "/prodotti": "Prodotti digitali",

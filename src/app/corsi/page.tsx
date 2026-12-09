@@ -5,7 +5,7 @@ import { CatalogoCorsi } from "@/components/CatalogoCorsi";
 import { meta } from "@/lib/seo";
 import { Crumbs } from "@/components/Crumbs";
 
-export const metadata = meta("Corsi, guide e percorsi di Rita Dolbakian", "Il catalogo di Rita Dolbakian: guida gratuita, Metodo A.G.E.N.D.A., Metodo Sold Out e Metodo Rita Dolbakian per imparare a massaggiare.", "/corsi", "/media/hero-ritratto.webp");
+export const metadata = meta("Corsi, guide e percorsi di Rita Dolbakian", "Il catalogo di Rita Dolbakian: guida gratuita, Metodo A.G.E.N.D.A., Metodo Sold Out e i corsi di massaggio dell'Accademia RD Method.", "/corsi", "/media/hero-ritratto.webp");
 
 export default function Corsi() {
   return (
@@ -24,11 +24,11 @@ export default function Corsi() {
       </div></section>
 
       <Faq items={[
-        { q: "Come scelgo il corso giusto?", a: "Dipende da cosa vuoi cambiare: se vuoi più clienti per la tua attività, parti dal Metodo A.G.E.N.D.A. o dal Metodo Sold Out. Se vuoi imparare a massaggiare, il Metodo Rita Dolbakian. Il test di orientamento nella pagina Percorsi ti aiuta a decidere." },
+        { q: "Come scelgo il corso giusto?", a: "Dipende da cosa vuoi cambiare: se vuoi più clienti per la tua attività, parti dal Metodo A.G.E.N.D.A. o dal Metodo Sold Out. Se vuoi imparare i miei protocolli di massaggio, l'Accademia RD Method. Il test di orientamento nella pagina Percorsi ti aiuta a decidere." },
         { q: "C'è qualcosa di gratuito per iniziare?", a: "Sì: la guida «Guida Metodo A.G.E.N.D.A.» e la call di orientamento." },
         { q: "Quali sono i prezzi?", a: "Per A.G.E.N.D.A. e Sold Out il prezzo si comunica durante la videochiamata di orientamento, perché dipende dal percorso giusto per te. I prodotti digitali, come Instagram Stories che vendono a 37 €, sono nella pagina Prodotti digitali. Gli altri prezzi sono nella pagina di ogni percorso." },
-        { q: "Posso seguire i corsi online?", a: "Sì: i percorsi per l'attività sono pensati per essere seguiti online. Per la tecnica di massaggio, lo studio è online e la pratica in presenza." },
-        { q: "Devo già lavorare nel benessere?", a: "Per A.G.E.N.D.A. e Metodo Sold Out sì: servono competenza e un'attività, anche appena avviata. Per il Metodo Rita Dolbakian si può partire da zero." },
+        { q: "Posso seguire i corsi online?", a: "Sì: i percorsi per l'attività sono pensati per essere seguiti online. Anche i corsi di massaggio dell'Accademia RD Method sono online, con 2 call individuali con me per correggere le manovre." },
+        { q: "Devo già lavorare nel benessere?", a: "Per A.G.E.N.D.A. e Metodo Sold Out sì: servono competenza e un'attività, anche appena avviata. Per l'Accademia RD Method si può partire anche da zero, ma i corsi sono pensati soprattutto per chi ha le basi." },
         { q: "Come accedo ai corsi dopo l'acquisto?", a: "Dall'Area Privata, con le credenziali che ricevi via email dopo l'iscrizione." },
       ]} />
     </>

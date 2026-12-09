@@ -31,7 +31,7 @@ const jsonLd = {
     {
       "@type": "Person", "@id": `${SITE.url}/#rita`, name: "Rita Dolbakian",
       jobTitle: "Massaggiatrice e formatrice nel benessere",
-      description: "Rita Dolbakian è una massaggiatrice e formatrice italiana con tredici anni di esperienza nel benessere. Ha creato il Metodo A.G.E.N.D.A., il Metodo Sold Out e il Metodo Rita Dolbakian per insegnare a operatrici e operatori del benessere a trovare clienti e a massaggiare con un metodo.",
+      description: "Rita Dolbakian è una massaggiatrice e formatrice italiana con tredici anni di esperienza nel benessere. Ha creato il Metodo A.G.E.N.D.A., il Metodo Sold Out e l'Accademia RD Method per insegnare a operatrici e operatori del benessere a trovare clienti e a massaggiare con un metodo.",
       url: `${SITE.url}/chi-sono`, image: `${SITE.url}/media/rita-ritratto-camice.webp`,
       worksFor: { "@id": `${SITE.url}/#academy` }, knowsAbout: TOPICS, knowsLanguage: "it", nationality: "IT",
       sameAs: SAME,

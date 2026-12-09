@@ -147,7 +147,7 @@ export default function Home() {
           <div className="mt-5 grid gap-5 md:grid-cols-2">
             {[
               { t: "Metodo Sold Out", d: "Il massimo affiancamento, a tu per tu: lavoriamo insieme, da vicino, finché non diventi il riferimento del tuo territorio.", tag: "Il massimo affiancamento", href: "/percorsi/sold-out", art: "arch" as const, id: "card-wm" },
-              { t: "Metodo Rita Dolbakian", d: "Per imparare a massaggiare e perfezionare la tecnica, online e in presenza.", tag: "Per le tue mani", href: "/percorsi/metodo-rita-dolbakian", art: "stones" as const, id: "card-rd" },
+              { t: "Accademia RD Method", d: "I miei protocolli di massaggio, in corsi online. Il primo è FlowShape, il drenante.", tag: "Per le tue mani", href: "/percorsi/metodo-rita-dolbakian", art: "stones" as const, id: "card-rd" },
             ].map((p, i) => (
               <Reveal key={p.t} delay={i * 0.08}>
                 <Link href={p.href} className="lift zoom group flex h-full flex-col rounded-3xl border border-ivory/15 p-4 hover:border-rose sm:flex-row sm:items-center sm:gap-5">
@@ -235,7 +235,7 @@ export default function Home() {
         { q: "Come capisco quale percorso fa per me?", a: "Puoi fare il test di orientamento nella pagina Percorsi, scaricare la guida gratuita oppure prenotare la call, per capire insieme da dove ripartire." },
         { q: "La call di orientamento costa qualcosa?", a: "No, è gratuita. In call mi racconti a che punto sei e io ti dico cosa farei al posto tuo." },
         { q: "Devo già avere clienti o un seguito sui social?", a: "No. Serve avere una competenza nel benessere. Il resto lo costruiamo insieme." },
-        { q: "Posso imparare a massaggiare partendo da zero?", a: "Sì. Il Metodo Rita Dolbakian parte dalle fondamenta del tocco e prosegue per livelli, online e in presenza." },
+        { q: "Posso imparare a massaggiare partendo da zero?", a: "Sì. I corsi dell'Accademia RD Method sono pensati soprattutto per chi ha le basi, ma puoi partire anche da zero: ti alleni di più e usi le call con me per farti correggere." },
         { q: "Mi garantisci dei risultati?", a: "No, e diffido di chi lo fa. Ti do un metodo e un affiancamento. I risultati dipendono dalla tua situazione di partenza e dal tuo impegno." },
         { q: "Posso cambiare idea dopo l'acquisto?", a: "Sì. Per i consumatori c'è il recesso di legge di 14 giorni. In più, su tutti i percorsi, c'è la garanzia soddisfatti o rimborsati per tutta la durata del percorso: a patto che tu partecipi (Zoom, eventi) e svolga le attività richieste." },
       ]} />

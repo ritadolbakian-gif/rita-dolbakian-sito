@@ -150,7 +150,7 @@ export default function MetodoAgenda() {
       <Outcomes n="10" label="Dopo A.G.E.N.D.A." title="E *poi*?" cols={3} items={[
         { t: "Prosegui da sola", d: "Hai il metodo, il piano e i numeri da guardare. Puoi andare avanti con i tuoi tempi." },
         { t: "Passi a Sold Out", d: "Se vuoi il massimo affiancamento: mentorship 1:1 di 6 mesi con me, 8 posti a trimestre." },
-        { t: "Ti serve la tecnica?", d: "C'è anche il Metodo Rita Dolbakian, per massaggiare con mani sicure." },
+        { t: "Ti serve la tecnica?", d: "C'è anche l'Accademia RD Method, con i miei protocolli di massaggio." },
       ]} />
 
       <section className="section-dark section">

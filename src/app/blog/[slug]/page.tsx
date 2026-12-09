@@ -61,7 +61,7 @@ export default async function Post({ params }: PageProps<"/blog/[slug]">) {
     <aside className="my-12 rounded-3xl bg-ink p-7 md:p-9 section-dark">
       <p className="eyebrow !mb-0 !text-ivory/60">{isTech ? "Se vuoi imparare con un metodo" : "Guida gratuita"}</p>
       <p className="font-display text-3xl md:text-4xl mt-3 leading-[1.08] !text-ivory">{isTech ? <>Mani sicure, <em className="kw">tocco consapevole</em>.</> : <>I primi 10 clienti online: <em className="kw">da dove cominciare</em>.</>}</p>
-      <p className="mt-3 text-[0.95rem] !text-ivory/75">{isTech ? "Scopri il Metodo Rita Dolbakian: tre livelli, online e in presenza." : "La mia guida pratica per chi lavora nel benessere."}</p>
+      <p className="mt-3 text-[0.95rem] !text-ivory/75">{isTech ? "Scopri l'Accademia RD Method: i miei protocolli di massaggio, in corsi online." : "La mia guida pratica per chi lavora nel benessere."}</p>
       <Link href={isTech ? "/percorsi/metodo-rita-dolbakian" : "/guida-gratuita"} className="btn btn-primary mt-6 !min-h-12 !text-white hover:!text-ink !no-underline">{isTech ? "Scopri il metodo" : "Ricevi la guida via email"} <span className="arr">→</span></Link>
     </aside>
   );
@@ -126,7 +126,7 @@ export default async function Post({ params }: PageProps<"/blog/[slug]">) {
             )}
 
             <div className="mt-10 flex flex-wrap gap-3">
-              {isTech ? <Link href="/percorsi/metodo-rita-dolbakian" className="btn btn-primary">Scopri il Metodo Rita Dolbakian <span className="arr">→</span></Link> : <Link href="/guida-gratuita" className="btn btn-primary">Ricevi la guida via email <span className="arr">→</span></Link>}
+              {isTech ? <Link href="/percorsi/metodo-rita-dolbakian" className="btn btn-primary">Scopri l'Accademia RD Method <span className="arr">→</span></Link> : <Link href="/guida-gratuita" className="btn btn-primary">Ricevi la guida via email <span className="arr">→</span></Link>}
               <Link href="/call-orientamento" className="btn btn-ghost">Prenota la call con me</Link>
             </div>
 
