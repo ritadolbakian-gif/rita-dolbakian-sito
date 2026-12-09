@@ -30,7 +30,7 @@ export const metadata = meta(
 
 const PAY_NOTE = "Puoi pagare anche a rate con Klarna o PayPal.";
 
-function Buy({ children = `Voglio il corso FlowShape · ${PRICE}`, note = true, center = false }: { children?: ReactNode; note?: boolean; center?: boolean }) {
+function Buy({ children = "Voglio il FlowShape", note = true, center = false }: { children?: ReactNode; note?: boolean; center?: boolean }) {
   return (
     <div className={center ? "flex flex-col items-center" : ""}>
       <CheckoutButton href={CHECKOUT.flowshape}>{children}</CheckoutButton>
@@ -181,7 +181,7 @@ export default function FlowShape() {
             ))}
           </div>
           <p className="mt-6 font-display text-3xl md:text-4xl max-w-3xl">Hai notato? Quasi tutte finiscono con <em className="kw">«vorrei un pacchetto»</em>. Questo è quello che succede quando il drenante si vede.</p>
-          <div className="mt-10"><Buy>Voglio imparare il FlowShape</Buy></div>
+          <div className="mt-10"><Buy /></div>
         </div>
       </section>
 
