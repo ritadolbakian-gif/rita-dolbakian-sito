@@ -39,19 +39,6 @@ function Buy({ children = `Voglio il corso FlowShape · ${PRICE}`, note = true, 
   );
 }
 
-const LESSONS: [string, string, string][] = [
-  ["00", "Introduzione al metodo FlowShape", "Chi sono, come è nato il metodo e come costruire pacchetti e percorsi per le tue clienti."],
-  ["01", "Gambe davanti", "Dall'inguine al piede: come si «apre» la stazione, gli scivolamenti sulla coscia, il ginocchio, la caviglia, le dita."],
-  ["02", "La tua postura", "Come stai in piedi e come usi il corpo, per lavorare bene e non distruggerti la schiena."],
-  ["03", "Addome", "La direzione giusta, il pompaggio, il movimento che segue l'intestino e la «farfalla»."],
-  ["04", "Braccia", "Dall'ascella alla mano, partendo dalle stazioni che aprono il braccio."],
-  ["05", "Come girare la cliente", "Senza imbarazzi e senza perdere il ritmo del trattamento."],
-  ["06", "Gambe dietro", "Gluteo, coscia, polpaccio e pianta del piede."],
-  ["07", "Schiena", "Il drenaggio leggero e la chiusura rilassante."],
-  ["08", "Il massaggio completo, tutto di fila", "Lo guardi mentre ti alleni."],
-  ["09", "La chiusura del trattamento", "Come accompagni la cliente alla fine, perché si ricordi di te."],
-];
-
 const MESSAGES: { n: number; alt: string }[] = [
   { n: 6, alt: "«Gambe super leggere e pancia piattissima! Ricominciamo con pacchetto da 10 solito? Mani da favola»" },
   { n: 5, alt: "«Grazie per il massaggio di ieri. Mi sento le gambe leggerissime e addome sgonfissimo!»" },
@@ -62,14 +49,12 @@ const MESSAGES: { n: number; alt: string }[] = [
   { n: 3, alt: "«Instagram mi ha regalato te quest'anno! Sei diventata la mia massaggiatrice preferita!»" },
 ];
 
-const INCLUDED: { i: string; t: string; d: ReactNode; soon?: string }[] = [
-  { i: "🎬", t: "Il videocorso FlowShape", d: "Tutta la sequenza divisa per zone del corpo, con la postura e il massaggio completo di fila. Lo guardi quando vuoi, da telefono o da computer, e l'accesso è per sempre." },
-  { i: "📖", t: "La dispensa fotografica", d: "Il manuale con tutte le manovre in ordine, foto per foto, e la mappa dei punti di scarico. Da tenere in cabina." },
-  { i: "🧺", t: "Prima, durante e dopo il trattamento", d: "Come si gestisce una cabina: il lettino, l'igiene, come ti presenti, l'accoglienza in studio e a domicilio, il comfort della cliente, la chiusura e cosa fare dopo." },
-  { i: "📏", t: "Il Kit Risultati", soon: "In arrivo: disponibile dai primi di gennaio", d: <><ol className="mt-1 list-decimal pl-5 space-y-1"><li>Come si prendono le misure</li><li>Come si fanno le foto</li><li>Come si costruiscono casi studio per vendere i tuoi pacchetti</li></ol><p className="mt-3">Non ti insegno solo a fare il drenante: ti insegno a <strong>far vedere</strong> i risultati. Così le clienti capiscono quanto vale e lo prenotano a pacchetti.</p></> },
-  { i: "📞", t: "2 call individuali con me", d: "Da usare entro 12 mesi. Mi mandi un video mentre fai le manovre, e in call le rivediamo insieme e ti correggo." },
-  { i: "💬", t: "Il gruppo di supporto su Telegram", d: "Solo per chi impara il metodo FlowShape. Domande, dubbi, confronto con le altre operatrici." },
-  { i: "🎓", t: "L'attestato di partecipazione", d: "Si sblocca quando hai completato tutto il corso." },
+const BONUSES: { i: string; t: string; d: ReactNode; soon?: string }[] = [
+  { i: "🧺", t: "Prima, durante e dopo il trattamento", d: "Come si gestisce una cabina: il lettino, l'igiene, come ti presenti, l'accoglienza in studio e a domicilio, il comfort della cliente e la chiusura. Tutto quello che fa sentire la cliente in mani esperte." },
+  { i: "📏", t: "Il Kit Risultati", soon: "Disponibile dai primi di gennaio", d: <><ol className="list-decimal pl-5 space-y-1"><li>Come si prendono le misure</li><li>Come si fanno le foto</li><li>Come si costruiscono casi studio per vendere i tuoi pacchetti</li></ol><p className="mt-3">Non ti insegno solo a fare il drenante: ti insegno a <strong className="text-ink">far vedere</strong> i risultati.</p></> },
+  { i: "📞", t: "2 call individuali con me", d: "Da usare entro 12 mesi. Mi mandi un video mentre fai le manovre, e in call le rivediamo insieme e ti correggo. Come avermi accanto al lettino." },
+  { i: "💬", t: "Il gruppo di supporto su Telegram", d: "Solo per chi impara il metodo FlowShape: domande, dubbi, confronto con le altre operatrici. Non resti mai da sola." },
+  { i: "🎓", t: "L'attestato di partecipazione", d: "Si sblocca quando hai completato tutto il corso: la prova che il metodo l'hai portato fino in fondo." },
 ];
 
 const COMPARE: [string, string][] = [
@@ -200,28 +185,50 @@ export default function FlowShape() {
         </div>
       </section>
 
-      {/* 5 · Cosa impari */}
-      <section className="section">
+      {/* 5 · Tutto quello che ricevi */}
+      <section className="section" id="cosa-ricevi">
         <div className="wrap">
-          <Label n="04" t="Cosa impari, zona per zona" />
-          <Heading text="Il trattamento, *esattamente* come lo faccio io in studio." className="text-5xl md:text-6xl max-w-4xl" />
-          <p className="mt-5 text-lg text-stone max-w-2xl">In ogni video ti mostro la manovra piano, te la spiego, e poi la rifaccio alla velocità vera. E ti dico i nomi giusti di muscoli, ossa e stazioni linfatiche, così sai sempre dove sono le tue mani e perché.</p>
-          <ol className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {LESSONS.map(([n, t, d], i) => (
-              <li key={n}><Reveal delay={(i % 3) * 0.06}>
-                <div className="lift h-full overflow-hidden rounded-3xl border border-[var(--line)] bg-ivory">
-                  <Image src={`${M}/lezione-${n}.webp`} alt={`Copertina della lezione ${t}`} width={640} height={360} sizes="(min-width:1024px) 30vw, (min-width:640px) 45vw, 100vw" className="h-auto w-full" />
-                  <div className="p-6"><p className="eyebrow">Lezione {Number(n)}</p><h3 className="font-display text-2xl mt-2 leading-tight">{t}</h3><p className="mt-2 text-stone text-[0.95rem]">{d}</p></div>
-                </div>
-              </Reveal></li>
-            ))}
-            <li><Reveal delay={0.12}>
-              <div className="lift h-full overflow-hidden rounded-3xl border border-rose/40 bg-blush/30">
-                <Image src={`${M}/lezione-10.webp`} alt="Copertina del video bonus Prima, durante e dopo il trattamento" width={640} height={360} sizes="(min-width:1024px) 30vw, (min-width:640px) 45vw, 100vw" className="h-auto w-full" />
-                <div className="p-6"><p className="eyebrow !text-rose">Bonus</p><h3 className="font-display text-2xl mt-2 leading-tight">Prima, durante e dopo il trattamento</h3><p className="mt-2 text-stone text-[0.95rem]">Come si gestisce una cabina, dall&apos;accoglienza alla chiusura.</p></div>
+          <Label n="04" t="Tutto quello che ricevi" />
+          <Heading text="Ecco cosa trovi *dentro* il FlowShape." className="text-5xl md:text-7xl max-w-4xl" />
+
+          {/* Il corso */}
+          <Reveal>
+            <div className="mt-14 grid overflow-hidden rounded-3xl bg-ink text-ivory lg:grid-cols-[1.1fr_1fr]">
+              <div className="relative min-h-72"><Image src="/media/rita-massaggio-2.webp" alt="Rita Dolbakian mentre mostra una manovra" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" style={{ objectPosition: "50% 40%" }} /></div>
+              <div className="p-8 md:p-10 flex flex-col justify-center">
+                <span className="w-fit rounded-full bg-rose px-4 py-1 text-xs font-medium uppercase tracking-[0.16em] text-white">Il corso</span>
+                <h3 className="font-display text-4xl md:text-5xl mt-5 leading-tight">Il videocorso FlowShape <em className="kw">e la dispensa fotografica</em></h3>
+                <ul className="mt-6 space-y-2 text-ivory/80">
+                  <li>✓ Il protocollo completo, zona per zona: gambe, addome, braccia, schiena</li>
+                  <li>✓ La postura giusta, per lavorare bene senza stancarti</li>
+                  <li>✓ Il massaggio completo tutto di fila, da seguire mentre ti alleni</li>
+                  <li>✓ La dispensa con tutte le manovre in ordine e la mappa dei punti di scarico</li>
+                  <li>✓ Accesso per sempre, da telefono o da computer</li>
+                </ul>
               </div>
-            </Reveal></li>
-          </ol>
+            </div>
+          </Reveal>
+
+          {/* I bonus */}
+          <div className="mt-6 grid gap-6 md:grid-cols-2">
+            {BONUSES.map((x, i) => (
+              <Reveal key={x.t} delay={(i % 2) * 0.08} className={i === BONUSES.length - 1 && BONUSES.length % 2 ? "md:col-span-2" : ""}>
+                <article className="lift relative h-full overflow-hidden rounded-3xl border border-[var(--line)] bg-blush/30 p-8 md:p-10">
+                  <span className="pointer-events-none absolute -right-2 -top-8 font-display text-[11rem] leading-none text-rose/15" aria-hidden>{i + 1}</span>
+                  <div className="relative">
+                    <div className="flex flex-wrap items-center gap-3">
+                      <span className="rounded-full bg-rose px-4 py-1 text-xs font-medium uppercase tracking-[0.16em] text-white">Bonus {i + 1}</span>
+                      {x.soon && <span className="rounded-full border border-rose px-3 py-1 text-xs text-rose">{x.soon}</span>}
+                    </div>
+                    <p className="mt-6 text-4xl" aria-hidden>{x.i}</p>
+                    <h3 className="font-display text-4xl mt-3 leading-tight">{x.t}</h3>
+                    <div className="mt-4 text-stone">{x.d}</div>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+          <div className="mt-12 flex flex-col items-start gap-2"><Buy /></div>
         </div>
       </section>
 
@@ -244,30 +251,10 @@ export default function FlowShape() {
         </div>
       </section>
 
-      {/* 7 · Tutto quello che ricevi */}
-      <section className="section" id="cosa-ricevi">
-        <div className="wrap">
-          <Label n="06" t="Tutto quello che ricevi" />
-          <Heading text="Non solo il massaggio. *Tutto* quello che c'è intorno." className="text-5xl md:text-6xl max-w-4xl" />
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {INCLUDED.map((x, i) => (
-              <Reveal key={x.t} delay={(i % 3) * 0.07}>
-                <div className={`lift h-full rounded-3xl border p-7 ${x.soon ? "border-rose/50 bg-blush/20" : "border-[var(--line)]"}`}>
-                  <span className="text-3xl" aria-hidden>{x.i}</span>
-                  <h3 className="font-display text-3xl mt-3 leading-tight">{x.t}</h3>
-                  {x.soon && <p className="mt-2 inline-block rounded-full bg-ink px-3 py-1 text-xs text-ivory">{x.soon}</p>}
-                  <div className="mt-3 text-stone text-[0.97rem]">{x.d}</div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 8 · Prima e dopo il FlowShape */}
       <section className="section-dark section">
         <div className="wrap">
-          <Label n="07" t="Fai una scelta" />
+          <Label n="06" t="Fai una scelta" />
           <Heading text="Oggi, e *con il FlowShape*." className="text-5xl md:text-6xl max-w-3xl" />
           <div className="mt-12 overflow-hidden rounded-3xl border border-white/15">
             <div className="grid grid-cols-2 text-xs uppercase tracking-[0.15em]"><p className="p-5 text-ivory/50">Oggi</p><p className="p-5 text-rose">Con il FlowShape</p></div>
@@ -341,7 +328,7 @@ export default function FlowShape() {
         <div className="wrap grid gap-14 lg:grid-cols-[0.8fr_1.2fr] items-center">
           <Reveal><Slot kind="foto" id="rd-docente" label="Rita Dolbakian" ratio="4/5" art="leaf" /></Reveal>
           <div>
-            <Label n="08" t="Chi sono" />
+            <Label n="07" t="Chi sono" />
             <Heading text="Sono *Rita Dolbakian*." className="text-5xl md:text-6xl" />
             <div className="mt-6 space-y-4 text-lg text-stone max-w-xl">
               <p>Faccio la massaggiatrice dal 2013 e ho massaggiato più di 5.500 persone. All&apos;inizio il massaggio non mi piaceva nemmeno: per anni è stato il mio secondo lavoro. Poi ho deciso di fare sul serio, e il lettino mi ha cambiato la vita, anche dal punto di vista economico.</p>
