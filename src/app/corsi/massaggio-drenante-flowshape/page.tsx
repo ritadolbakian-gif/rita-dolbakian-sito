@@ -235,29 +235,10 @@ export default function FlowShape() {
         </div>
       </section>
 
-      {/* 6 · Dentro il corso */}
-      <section className="section bg-blush/30">
-        <div className="wrap">
-          <Label n="05" t="Guarda dentro il corso" />
-          <Heading text="Non compri *a scatola chiusa*." className="text-5xl md:text-6xl max-w-3xl" />
-          <p className="mt-5 text-lg text-stone max-w-2xl">La dispensa fotografica che trovi nella tua area riservata: tutte le manovre in ordine, foto per foto, con la mappa dei punti di scarico.</p>
-          <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
-            {[["manuale-copertina", "La copertina della dispensa"], ["manuale-mappa", "La mappa dei punti di scarico"], ["manuale-manovre", "Le manovre della coscia, foto per foto"], ["manuale-addome", "L'addome, con lo schema"]].map(([f, c], i) => (
-              <Reveal key={f} delay={i * 0.07}>
-                <figure>
-                  <div className="overflow-hidden rounded-xl bg-white shadow-[0_20px_50px_-25px_rgba(11,10,9,.45)]"><Image src={`${M}/${f}.webp`} alt={c} width={1000} height={1415} sizes="(min-width:768px) 22vw, 45vw" className="h-auto w-full" /></div>
-                  <figcaption className="mt-3 text-sm text-stone">{c}</figcaption>
-                </figure>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 8 · Prima e dopo il FlowShape */}
       <section className="section-dark section">
         <div className="wrap">
-          <Label n="06" t="Fai una scelta" />
+          <Label n="05" t="Fai una scelta" />
           <Heading text="Oggi, e *con il FlowShape*." className="text-5xl md:text-6xl max-w-3xl" />
           <div className="mt-12 overflow-hidden rounded-3xl border border-white/15">
             <div className="grid grid-cols-2 text-xs uppercase tracking-[0.15em]"><p className="p-5 text-ivory/50">Oggi</p><p className="p-5 text-rose">Con il FlowShape</p></div>
@@ -313,7 +294,7 @@ export default function FlowShape() {
         <div className="wrap grid gap-14 lg:grid-cols-[0.8fr_1.2fr] items-center">
           <Reveal><Slot kind="foto" id="rd-docente" label="Rita Dolbakian" ratio="4/5" art="leaf" /></Reveal>
           <div>
-            <Label n="07" t="Chi sono" />
+            <Label n="06" t="Chi sono" />
             <Heading text="Sono *Rita Dolbakian*." className="text-5xl md:text-6xl" />
             <div className="mt-6 space-y-4 text-lg text-stone max-w-xl">
               <p>Faccio la massaggiatrice dal 2013 e ho massaggiato più di 5.500 persone. All&apos;inizio il massaggio non mi piaceva nemmeno: per anni è stato il mio secondo lavoro. Poi ho deciso di fare sul serio, e il lettino mi ha cambiato la vita, anche dal punto di vista economico.</p>
