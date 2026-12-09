@@ -38,7 +38,7 @@ export function Hero() {
           </p>
           <div className="rd-fade mt-8 md:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4" style={{ animationDelay: "1.05s" }}>
             <Link href="/call-orientamento" className="btn btn-primary justify-center">Prenota la call <span className="arr">→</span></Link>
-            <Link href="/percorsi" className="btn btn-ghost justify-center">Trova il tuo percorso</Link>
+            <Link href="/servizi" className="btn btn-ghost justify-center">Scopri i servizi</Link>
           </div>
           <p className="rd-fade mt-6 text-sm text-ivory/60" style={{ animationDelay: "1.2s" }}>Call gratuita in videochiamata</p>
           <div className="rd-fade mt-8 flex flex-wrap items-center gap-x-8 gap-y-4" style={{ animationDelay: "1.3s" }}>

@@ -14,7 +14,7 @@ export default function Shop() {
         <a href="#strumento" className="btn btn-ghost">Manuali e strumenti</a>
       </PageHero>
       <section className="section"><div className="wrap"><ShopGrid /></div></section>
-      <CtaBand title="Vuoi lavorare *con me al tuo fianco*?" primary={{ href: "/percorsi", label: "Guarda i percorsi" }} secondary={{ href: "/call-orientamento", label: "Prenota la call" }} />
+      <CtaBand title="Vuoi lavorare *con me al tuo fianco*?" primary={{ href: "/servizi", label: "Guarda i servizi" }} secondary={{ href: "/call-orientamento", label: "Prenota la call" }} />
       <Faq items={[
         { q: "Come ricevo quello che compro?", a: "Subito dopo il pagamento ti arriva un'email con l'accesso all'area corsi, dove trovi tutto." },
         { q: "Per quanto tempo restano miei?", a: "Per sempre: li rivedi e li scarichi quando vuoi." },

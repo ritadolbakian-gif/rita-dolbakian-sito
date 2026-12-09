@@ -109,7 +109,7 @@ export default function Home() {
             {[
               { n: "1", t: "La guida gratuita", d: "«Guida Metodo A.G.E.N.D.A.»: la guida pratica per fare i primi 10 clienti online.", href: "/guida-gratuita", cta: "Ricevi la guida via email" },
               { n: "2", t: "La call di orientamento", d: "Una chiacchierata a quattr'occhi per capire da dove ripartire.", href: "/call-orientamento", cta: "Prenota la call con me" },
-              { n: "3", t: "Il percorso con me", d: "Parti dal Metodo A.G.E.N.D.A., il primo affiancamento. Poi, se vuoi il massimo affiancamento, il Metodo Sold Out.", href: "/percorsi", cta: "Scegli il tuo percorso" },
+              { n: "3", t: "Il percorso con me", d: "Parti dal Metodo A.G.E.N.D.A., il primo affiancamento. Poi, se vuoi il massimo affiancamento, il Metodo Sold Out.", href: "/servizi/mentoring", cta: "Scegli il tuo percorso" },
             ].map((s, i) => (
               <Reveal key={s.n} delay={i * 0.1} className="bg-ivory">
                 <Link href={s.href} className="group p-8 md:p-10 h-full flex flex-col hover:bg-blush/30 transition-colors duration-500">

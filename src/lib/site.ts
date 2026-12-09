@@ -14,7 +14,7 @@ export const SITE = {
 export const NAV: { href: string; label: string; badge?: string }[] = [
   { href: "/", label: "Home" },
   { href: "/chi-sono", label: "Chi sono" },
-  { href: "/percorsi", label: "Percorsi" },
+  { href: "/servizi", label: "Servizi" },
   { href: "/shop", label: "Shop", badge: "Nuovo" },
   { href: "/casi-studio", label: "Casi studio" },
   { href: "/blog", label: "Blog" },

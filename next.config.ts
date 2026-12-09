@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/percorsi", destination: "/servizi/mentoring", permanent: true },
       { source: "/corsi", destination: "/shop", permanent: true },
       { source: "/prodotti", destination: "/shop", permanent: true },
       { source: "/risultati", destination: "/casi-studio", permanent: true },

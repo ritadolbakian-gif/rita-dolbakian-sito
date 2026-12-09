@@ -96,7 +96,7 @@ export default function ChiSono() {
       <Chapter id="oggi" n="05" label="Oggi" title="Dal 2024 lo insegno *a te*." img={<Slot kind="foto" id="story-oggi" label="Rita oggi" ratio="4/5" art="arch" />}>
         <p>Dal 2024, attraverso la mia Srl, insegno quello che ho imparato a chi lavora nel benessere. Ho trasformato il mio metodo in due percorsi: uno per la tua attività, uno per le tue mani.</p>
         <p>Con il <Link href="/percorsi/metodo-agenda" className="ulink text-ink">Metodo A.G.E.N.D.A.</Link> e <Link href="/percorsi/sold-out" className="ulink text-ink">Metodo Sold Out</Link> ti aiuto a farti trovare e scegliere. Con l'<Link href="/percorsi/metodo-rita-dolbakian" className="ulink text-ink">Accademia RD Method</Link> ti insegno i miei protocolli di massaggio. Seguo poche persone alla volta, perché voglio esserci davvero.</p>
-        <div className="flex flex-wrap gap-3 pt-2"><Link href="/call-orientamento" className="btn btn-primary">Prenota la call con me <span className="arr">→</span></Link><Link href="/percorsi" className="btn btn-ghost">Scegli il tuo percorso</Link></div>
+        <div className="flex flex-wrap gap-3 pt-2"><Link href="/call-orientamento" className="btn btn-primary">Prenota la call con me <span className="arr">→</span></Link><Link href="/servizi" className="btn btn-ghost">Scopri i servizi</Link></div>
       </Chapter>
 
       <section className="section-dark section">

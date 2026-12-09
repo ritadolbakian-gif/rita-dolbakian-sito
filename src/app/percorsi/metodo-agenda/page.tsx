@@ -22,7 +22,7 @@ const letters = [
 export default function MetodoAgenda() {
   return (
     <>
-      <Crumbs trail={[["Percorsi", "/percorsi"], ["Metodo A.G.E.N.D.A.", "/percorsi/metodo-agenda"]]} />
+      <Crumbs trail={[["Servizi", "/servizi"], ["Mentoring", "/servizi/mentoring"], ["Metodo A.G.E.N.D.A.", "/percorsi/metodo-agenda"]]} />
       <JsonLd data={courseLd("Metodo A.G.E.N.D.A.", "Percorso di 6 mesi con affiancamento individuale di Rita Dolbakian: il sistema per riempire l'agenda di un'attività nel benessere con Instagram, TikTok, posizionamento e strategie di acquisizione clienti.", "/percorsi/metodo-agenda", ["online"])} />
       <PageHero dark bgId="hero-scrive" eyebrow="Metodo A.G.E.N.D.A." title="L'agenda piena non deve dipendere *dalla stagione*." answer="Il Metodo A.G.E.N.D.A. è il mio sistema per riempire l'agenda usando social, posizionamento professionale e strategie di acquisizione clienti. 6 mesi di affiancamento individuale. Si parte da una call di orientamento.">
         <Link href="/call-orientamento" className="btn btn-primary">Prenota la call con me <span className="arr">→</span></Link>

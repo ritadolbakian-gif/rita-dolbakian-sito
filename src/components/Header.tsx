@@ -7,10 +7,8 @@ import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { NAV, SITE } from "@/lib/site";
 import { ANNOUNCE } from "@/lib/shop";
 
-const PERCORSI = [
-  { href: "/percorsi/metodo-agenda", t: "Metodo A.G.E.N.D.A.", d: "Per chi lavora nel benessere e vuole più clienti" },
-  { href: "/percorsi/sold-out", t: "Metodo Sold Out", d: "Il massimo affiancamento, a tu per tu con Rita" },
-];
+import { SERVIZI } from "@/lib/servizi";
+const PERCORSI = SERVIZI;
 
 const Lock = () => (
   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden><rect x="4" y="11" width="16" height="10" rx="2.5" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
@@ -72,7 +70,7 @@ export function Header() {
 
           <nav className="hidden xl:flex items-center" aria-label="Principale">
             {NAV.map((n) =>
-              n.href === "/percorsi" ? (
+              n.href === "/servizi" ? (
                 <div key={n.href} className="group relative">
                   <Link href={n.href} className="navlink" aria-current={cur(n.href)}>{n.label}<svg width="9" height="9" viewBox="0 0 10 10" className="transition-transform duration-300 group-hover:rotate-180" aria-hidden><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg></Link>
                   <div className="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition-all duration-300 absolute left-1/2 -translate-x-1/2 top-full pt-4">
@@ -83,7 +81,7 @@ export function Header() {
                           <span className="text-rose transition-transform duration-300 group-hover/i:translate-x-1">→</span>
                         </Link>
                       ))}
-                      <Link href="/percorsi" className="mt-1 flex items-center justify-between rounded-2xl bg-ink text-ivory px-5 py-3 text-sm">Non sai da dove partire? Fai il test <span>→</span></Link>
+                      <Link href="/call-orientamento" className="mt-1 flex items-center justify-between rounded-2xl bg-ink text-ivory px-5 py-3 text-sm">Non sai cosa fa per te? Prenota la call <span>→</span></Link>
                     </div>
                   </div>
                 </div>
