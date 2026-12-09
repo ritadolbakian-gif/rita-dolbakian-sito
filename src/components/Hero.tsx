@@ -28,10 +28,13 @@ export function Hero() {
           <Heading as="h1" text="Lavori nel benessere e vuoi *più clienti*?" className="text-[clamp(2.3rem,6vw,5.2rem)]" delay={0.2} immediate />
           <p className="rd-fade mt-6 max-w-2xl font-display text-[clamp(1.5rem,2.6vw,2.2rem)] leading-snug text-ivory" style={{ animationDelay: "0.7s" }}>Ti insegno a riempire la tua cabina e ad aumentare le tue tariffe.</p>
           <p className="rd-fade mt-8 max-w-xl text-lg text-ivory/75" style={{ animationDelay: "0.9s" }}>
-            Sono Rita Dolbakian, massaggiatrice dal 2013.
+            Sono Rita Dolbakian e sono massaggiatrice a domicilio dal 2013.
           </p>
           <p className="rd-fade mt-4 max-w-xl text-lg text-ivory/75" style={{ animationDelay: "0.98s" }}>
-            Nelle case più esclusive di Milano massaggio imprenditori, volti della TV, dello spettacolo e dello sport. Lì ho imparato come ci si fa scegliere e pagare bene. Ed è proprio questo che ti insegno.
+            Ho lavorato nelle case più esclusive di Milano, massaggiando imprenditori e volti noti della TV, dello spettacolo e dello sport.
+          </p>
+          <p className="rd-fade mt-4 max-w-xl text-lg text-ivory/75" style={{ animationDelay: "1.01s" }}>
+            In questi anni ho imparato come farsi scegliere e come farsi pagare prezzi alti. Oggi lo insegno alle massaggiatrici e ai massaggiatori della RD Academy.
           </p>
           <div className="rd-fade mt-8 md:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4" style={{ animationDelay: "1.05s" }}>
             <Link href="/call-orientamento" className="btn btn-primary justify-center">Prenota la call <span className="arr">→</span></Link>
