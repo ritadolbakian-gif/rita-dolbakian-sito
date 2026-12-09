@@ -1,170 +1,135 @@
-import { Outcomes, Steps, Objections, Compare, GuaranteeBand, GuaranteeConditions } from "@/components/Sections";
 import Link from "next/link";
-import { PageHero, Label, CtaBand, Faq, Tbc, JsonLd, courseLd } from "@/components/Ui";
+import Image from "next/image";
+import { Steps } from "@/components/Sections";
+import { PageHero, Label, Faq, JsonLd } from "@/components/Ui";
 import { Heading, Reveal } from "@/components/Motion";
 import { Slot } from "@/components/Slot";
-import { TrustBar } from "@/components/Proof";
 import { meta } from "@/lib/seo";
 import { Crumbs } from "@/components/Crumbs";
 
-export const metadata = meta("Metodo Rita Dolbakian: impara a massaggiare", "Il Metodo Rita Dolbakian per imparare a massaggiare e migliorare la tua tecnica: tre livelli, studio online e pratica in presenza.", "/percorsi/metodo-rita-dolbakian", "/media/hero-massaggio.webp");
+/**
+ * Vetrina dell'Accademia RD Method: un protocollo = un corso, ognuno con la sua pagina di vendita.
+ * L'indirizzo resta /percorsi/metodo-rita-dolbakian perché è collegato da tutto il sito.
+ * Quando un protocollo è pronto: metti `href` e `price`, togli `soon`.
+ */
 
-const levels = [
-  { n: "Livello 1", id: "rd-livello-1", art: "stones" as const, t: "Fondamenta del tocco", pts: ["Postura e uso del corpo", "Pressione, ritmo e continuità", "Le prime sequenze", "Ascolto della persona"], learn: "A sentire cosa fanno le tue mani.", who: "Per chi parte da zero" },
-  { n: "Livello 2", id: "rd-livello-2", art: "waves" as const, t: "Tecnica e precisione", pts: ["Sequenze complete e transizioni", "Adattare il tocco alla persona", "Cura dell'ambiente e dell'accoglienza", "Errori comuni e come correggerli"], learn: "A lavorare con più sicurezza e fluidità.", who: "Per chi ha le basi" },
-  { n: "Livello 3", id: "rd-livello-3", art: "arch" as const, t: "Perfezionamento e mestiere", pts: ["Affinare il proprio stile", "Costruire il tuo trattamento firma", "Spiegare cosa fai a chi non ti conosce", "Un passo verso la tua attività"], learn: "A riconoscere e raccontare il tuo modo di lavorare.", who: "Per chi massaggia già" },
+export const metadata = meta("Accademia RD Method: i protocolli di massaggio di Rita Dolbakian", "L'Accademia RD Method di Rita Dolbakian: corsi online di massaggio, un protocollo per corso. Il primo è FlowShape, il corso di massaggio drenante.", "/percorsi/metodo-rita-dolbakian", "/media/flowshape/copertina-corso.webp");
+
+type Protocol = { t: string; d: string; img?: string; href?: string; price?: string; soon?: boolean };
+
+const PROTOCOLS: Protocol[] = [
+  { t: "FlowShape · Massaggio drenante", d: "Il drenante che si vede dalla prima seduta: gambe leggere, pancia sgonfia, clienti che tornano a pacchetti.", img: "/media/flowshape/copertina-corso.webp", href: "/corsi/massaggio-drenante-flowshape", price: "447 €" },
+  { t: "Massaggio modellante", d: "Per lavorare la silhouette e accompagnare le clienti nei percorsi di rimodellamento.", soon: true },
+  { t: "Massaggio linfo-modellante", d: "Il drenante e il modellante insieme, in un unico trattamento.", soon: true },
+  { t: "Massaggio drenante viso", d: "Un viso più sgonfio e luminoso, con manovre delicate e precise.", soon: true },
+  { t: "Massaggio rilassante", d: "Il trattamento che fa tornare le clienti per il piacere di stare bene.", soon: true },
+  { t: "Massaggio decontratturante", d: "Per sciogliere le tensioni di schiena, collo e spalle.", soon: true },
+  { t: "Massaggio in gravidanza", d: "Come accompagnare le future mamme, in sicurezza e con le attenzioni giuste.", soon: true },
 ];
 
-const day = [
-  ["Prima", "Guardi la lezione online, quante volte vuoi."],
-  ["Poi", "Ti alleni sui movimenti, a casa."],
-  ["In presenza", "Io e il gruppo ti aiutiamo a correggere i dettagli."],
-  ["Dopo", "Ripeti, chiedi, ricevi un riscontro."],
+const INCLUDED = [
+  ["🎬", "Il videocorso, zona per zona", "Ogni manovra mostrata piano, spiegata e poi rifatta alla velocità vera."],
+  ["📖", "La dispensa fotografica", "Tutte le manovre in ordine, foto per foto, da tenere in cabina."],
+  ["🧺", "Prima, durante e dopo il trattamento", "Come si gestisce una cabina: accoglienza, igiene, postura, chiusura."],
+  ["📞", "2 call individuali con me", "Da usare entro 12 mesi, per rivedere le manovre insieme e correggerle."],
+  ["💬", "Il gruppo di supporto", "Su Telegram, solo per chi impara i protocolli dell'Accademia."],
+  ["🎓", "L'attestato di partecipazione", "Si sblocca quando completi il corso. Accesso al corso per sempre."],
 ];
 
-export default function MetodoRD() {
+export default function Accademia() {
+  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.ritadolbakian.it";
+  const ready = PROTOCOLS.filter((p) => p.href);
   return (
     <>
-      <Crumbs trail={[["Percorsi", "/percorsi"], ["Metodo Rita Dolbakian", "/percorsi/metodo-rita-dolbakian"]]} />
-      <JsonLd data={courseLd("Metodo Rita Dolbakian", "Formazione pratica per imparare a massaggiare e migliorare la propria tecnica, online e in presenza.", "/percorsi/metodo-rita-dolbakian", ["online", "onsite"])} />
-      <PageHero dark bgId="hero-massaggio" eyebrow="Metodo Rita Dolbakian" title="Ti insegno a massaggiare *come lavoro io*." answer="Il Metodo Rita Dolbakian è il mio percorso di formazione pratica per imparare a massaggiare e migliorare la propria tecnica. Nasce da tredici anni di lavoro sul campo ed è semplificato per essere seguito a partire dal tuo livello: lezioni online per studiare, pratica in presenza per mettere le mani.">
-        <Link href="/call-orientamento" className="btn btn-primary">Scegli il tuo livello con me <span className="arr">→</span></Link>
-        <Link href="#livelli" className="btn btn-ghost">Guarda i tre livelli</Link>
+      <Crumbs trail={[["Corsi", "/corsi"], ["Accademia RD Method", "/percorsi/metodo-rita-dolbakian"]]} />
+      <JsonLd data={{
+        "@context": "https://schema.org", "@type": "ItemList", name: "Accademia RD Method: i protocolli di massaggio di Rita Dolbakian",
+        itemListElement: ready.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.t, url: `${base}${p.href}` })),
+      }} />
+      <PageHero dark bgId="hero-massaggio" eyebrow="Accademia RD Method" title="I protocolli di massaggio di *Rita Dolbakian*." answer="Corsi online di massaggio, uno per ogni protocollo: ti insegno i trattamenti che faccio ogni giorno nel mio studio, zona per zona e manovra per manovra. Li compri uno alla volta, scegli quello che ti serve e lo tieni per sempre.">
+        <Link href="/corsi/massaggio-drenante-flowshape" className="btn btn-primary">Scopri il corso FlowShape <span className="arr">→</span></Link>
+        <Link href="#protocolli" className="btn btn-ghost">Tutti i protocolli</Link>
       </PageHero>
 
-      <section className="py-4"><div className="wrap"><p className="text-center text-sm text-stone rounded-2xl border border-dashed border-rose/60 p-4">Struttura dei livelli in bozza: <Tbc>mia validazione su programma, durata, sedi e prezzi</Tbc></p></div></section>
-
-      <section className="section">
-        <div className="wrap grid gap-14 lg:grid-cols-2 items-center">
-          <Reveal><Slot kind="foto" id="rd-hero" label="Rita insegna una tecnica" ratio="4/5" art="stones" /></Reveal>
-          <div>
-            <Label n="01" t="Cosa lo rende diverso" />
-            <Heading text="Tecnica, *ascolto*, presenza." className="text-5xl md:text-6xl" />
-            <div className="mt-8 space-y-4 text-lg text-stone max-w-xl">
-              <p>Hai visto cento video e non sei sicura delle tue mani. La pressione giusta non si impara a parole. Il mio metodo l'ho studiato, testato e semplificato in tredici anni: sai cosa fai, in che ordine, e perché.</p>
-              <p>Non impari a ripetere dei movimenti. Impari a sentire, a dosare, a restare con la persona che hai davanti.</p>
-              <p className="text-sm"><Tbc>i tratti distintivi del mio metodo</Tbc></p>
-            </div>
+      <section id="protocolli" className="section scroll-mt-24">
+        <div className="wrap">
+          <Label n="01" t="I protocolli" />
+          <Heading text="Un protocollo, *un corso*." className="text-5xl md:text-7xl" />
+          <p className="mt-5 text-lg text-stone max-w-2xl">Il primo è online: FlowShape, il mio massaggio drenante. Gli altri arrivano uno alla volta.</p>
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {PROTOCOLS.map((p, i) => {
+              const card = (
+                <div className={`h-full rounded-3xl p-4 flex flex-col ${p.soon ? "bg-ivory border border-[var(--line)] opacity-80" : "lift zoom bg-blush/40"}`}>
+                  <div className="relative">
+                    {p.img ? <Image src={p.img} alt={p.t} width={1280} height={720} sizes="(min-width:1024px) 30vw, (min-width:640px) 45vw, 100vw" className="h-auto w-full rounded-2xl" /> : <Slot kind="foto" label={p.t} ratio="16/9" art={(["stones", "waves", "arch", "orbs", "leaf"] as const)[i % 5]} />}
+                    <span className={`absolute top-3 left-3 rounded-full px-3 py-1 text-xs ${p.soon ? "bg-ivory text-ink" : "bg-rose text-white"}`}>{p.soon ? "In arrivo" : "Disponibile"}</span>
+                  </div>
+                  <div className="p-3 pt-5 flex flex-col flex-1">
+                    <h3 className="font-display text-3xl leading-tight">{p.t}</h3>
+                    <p className="mt-2 text-stone text-[0.95rem] flex-1">{p.d}</p>
+                    {!p.soon && <p className="mt-5 flex justify-between text-sm font-medium"><span>{p.price}</span><span className="transition-transform duration-500 group-hover:translate-x-2">Scopri il corso →</span></p>}
+                  </div>
+                </div>
+              );
+              return <Reveal key={p.t} delay={(i % 3) * 0.08}>{p.href ? <Link href={p.href} className="group block h-full">{card}</Link> : card}</Reveal>;
+            })}
           </div>
         </div>
       </section>
 
-      <section id="livelli" className="section bg-blush/30">
+      <section className="section-dark section">
         <div className="wrap">
-          <Label n="02" t="Programma" />
-          <Heading text="Tre livelli. *Parti* da dove sei." className="text-5xl md:text-7xl" />
-          <p className="mt-5 text-lg text-stone max-w-xl">Non devi fare tutto. Scegli il livello che ti somiglia oggi: in call di orientamento lo scegliamo insieme.</p>
-          <div className="mt-14 grid gap-6 lg:grid-cols-3">
-            {levels.map((l, i) => (
-              <Reveal key={l.n} delay={i * 0.1}>
-                <article className="lift zoom bg-ivory rounded-3xl p-4 h-full flex flex-col">
-                  <Slot kind="foto" id={l.id} label={l.t} ratio="4/3" art={l.art} />
-                  <div className="p-4 pt-6 flex flex-col flex-1">
-                    <span className="eyebrow">{l.n}</span>
-                    <h3 className="font-display text-3xl mt-2">{l.t}</h3>
-                    <ul className="mt-5 space-y-2 text-stone flex-1">{l.pts.map((p) => <li key={p}>— {p}</li>)}</ul>
-                    <p className="mt-5 font-display text-xl">Impari: <em className="kw">{l.learn}</em></p>
-                    <p className="mt-3 text-sm text-rose">{l.who}</p>
-                  </div>
-                </article>
+          <Label n="02" t="In ogni protocollo" />
+          <Heading text="Non solo il massaggio. *Tutto* quello che c'è intorno." className="text-5xl md:text-6xl max-w-4xl" />
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {INCLUDED.map(([i, t, d], k) => (
+              <Reveal key={t} delay={(k % 3) * 0.07}>
+                <div className="rounded-3xl border border-white/15 p-7 h-full">
+                  <span className="text-3xl" aria-hidden>{i}</span>
+                  <h3 className="font-display text-3xl mt-3 leading-tight">{t}</h3>
+                  <p className="mt-3 text-ivory/70">{d}</p>
+                </div>
               </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      <Outcomes n="03" title="Cosa porti *a casa*" cols={4} items={[
-        { t: "Mani più sicure", d: "Sai cosa fare, in che ordine e perché." },
-        { t: "Un tocco ascoltato", d: "Dosi la pressione e il ritmo in base alla persona." },
-        { t: "Un metodo ripetibile", d: "Sequenze che puoi rifare con costanza e qualità." },
-        { t: "Fiducia nel tuo lavoro", d: "Perché sai spiegare cosa fai e come lo fai." },
+      <Steps n="03" title="Come *funziona*" items={[
+        { t: "Scegli il protocollo", d: "Ogni corso è a sé: prendi quello che ti serve oggi." },
+        { t: "Accedi subito", d: "Dopo il pagamento ricevi l'accesso alla tua area riservata, per sempre." },
+        { t: "Ti alleni", d: "Guardi le lezioni con i tuoi tempi e ti alleni su amiche e parenti." },
+        { t: "Ti correggo io", d: "Con le 2 call individuali rivediamo insieme le tue manovre." },
       ]} />
-
-      <section className="section-dark section">
-        <div className="wrap">
-          <Label n="04" t="Come si impara" />
-          <Heading text="Online *e* in presenza." className="text-5xl md:text-7xl" />
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
-            <Reveal><div className="rounded-3xl border border-ivory/15 p-6 md:p-8 h-full">
-              <h3 className="font-display text-3xl">Online</h3>
-              <ul className="mt-4 space-y-2 text-ivory/70"><li>— Lezioni video con dimostrazione della tecnica</li><li>— Esercizi guidati da ripetere</li><li>— Confronto e correzioni sul tuo lavoro</li></ul>
-              <div className="mt-6"><Slot kind="video" id="rd-online" label="Anteprima lezione" ratio="16/9" art="waves" /></div>
-            </div></Reveal>
-            <Reveal delay={0.1}><div className="rounded-3xl border border-ivory/15 p-6 md:p-8 h-full">
-              <h3 className="font-display text-3xl">In presenza</h3>
-              <ul className="mt-4 space-y-2 text-ivory/70"><li>— Pratica diretta, mani su mani</li><li>— Gruppi piccoli, attenzione a ognuna</li><li>— Sedi e date: <Tbc>calendario e luoghi</Tbc></li></ul>
-              <div className="mt-6"><Slot kind="foto" id="rd-aula" label="Formazione in aula" ratio="16/9" art="orbs" /></div>
-            </div></Reveal>
-          </div>
-          <ol className="mt-14 grid gap-4 md:grid-cols-4">
-            {day.map(([t, d], i) => <li key={t}><Reveal delay={i * 0.08}><div className="rounded-3xl bg-ivory/5 p-6 h-full"><span className="font-display text-5xl kw leading-none">{i + 1}</span><h3 className="font-display text-2xl mt-3">{t}</h3><p className="mt-2 text-sm text-ivory/65">{d}</p></div></Reveal></li>)}
-          </ol>
-        </div>
-      </section>
 
       <section className="section">
         <div className="wrap grid gap-14 lg:grid-cols-[0.8fr_1.2fr] items-center">
           <Reveal><Slot kind="foto" id="rd-docente" label="Rita come insegnante" ratio="4/5" art="leaf" /></Reveal>
           <div>
-            <Label n="05" t="Chi insegna" />
+            <Label n="04" t="Chi insegna" />
             <Heading text="Impari da chi lo *fa* ogni giorno." className="text-5xl md:text-6xl" />
-            <p className="mt-6 text-lg text-stone max-w-xl">Sono massaggiatrice prima ancora che formatrice. Ti insegno quello che ho studiato, provato e semplificato in tredici anni.</p>
+            <p className="mt-6 text-lg text-stone max-w-xl">Faccio la massaggiatrice dal 2013 e ho massaggiato più di 5.500 persone, nel mio studio, a domicilio e nelle case più esclusive di Milano. Nell&apos;Accademia ti insegno i protocolli che uso ogni giorno con le mie clienti: quelli che danno risultati e le fanno tornare.</p>
             <Link href="/chi-sono" className="btn btn-ghost mt-8">Leggi la mia storia <span className="arr">→</span></Link>
           </div>
         </div>
       </section>
 
-      <section className="section bg-blush/30">
-        <div className="wrap">
-          <Label n="06" t="Chi ha imparato" />
-          <Heading text="Le mani cambiano. Si *sente*." className="text-5xl md:text-6xl max-w-3xl" />
-          <div className="mt-12"><TrustBar items={[{ t: "Parti dal tuo livello", d: "Tre livelli: scegli quello giusto per te." }, { t: "Pratica vera", d: "Online per studiare, in presenza per mettere le mani." }, { t: "Gruppi piccoli", d: "Attenzione a ognuna, non una platea." }, { t: "Niente promesse di cura", d: "Formazione sulla tecnica, non una terapia." }]} /></div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="wrap grid gap-12 md:grid-cols-2">
-          <div><Label n="07" t="Per chi è" /><Heading text="Per chi *vuole* farlo bene." className="text-5xl" />
-            <ul className="mt-6 space-y-2 text-stone"><li>✓ Principianti che vogliono basi solide</li><li>✓ Professionisti che vogliono perfezionarsi</li><li>✓ Chi vuole mettere le mani su un corpo, non solo guardare video</li></ul></div>
-          <div><Label n="08" t="Certificazione" /><Heading text="Cosa *ottieni* alla fine." className="text-5xl" />
-            <p className="mt-6 text-stone">Al termine è previsto un attestato. <Tbc>tipo di attestato (es. Attestato RD Academy), requisiti, ore</Tbc> Leggi di più su <Link href="/formazione-certificata" className="ulink text-ink">formazione certificata</Link>.</p></div>
-        </div>
-        <div className="wrap mt-12"><p className="text-xs text-stone max-w-3xl">Il Metodo Rita Dolbakian è formazione su tecnica manuale e benessere. Non è una formazione sanitaria e non offre promesse di tipo terapeutico. <Tbc>indicazioni legali e di qualifica professionale</Tbc></p></div>
-      </section>
-
-      <GuaranteeBand />
-
-      <GuaranteeConditions n="09" id="garanzia" imageId="garanzia-testo" />
-
-      <Objections n="10" items={[
-        { t: "Non ho mai massaggiato", d: "Il Livello 1 parte da zero. Nessuno si aspetta che tu sappia già." },
-        { t: "Ho paura di sbagliare o di fare male", d: "È normale. Si impara a dosare piano, con feedback, e a riconoscere quando fermarsi." },
-        { t: "Può funzionare online?", d: "Lo studio sì. Per questo la pratica è in presenza e, online, serve esercizio regolare con un riscontro." },
-        { t: "Non ho ancora uno spazio attrezzato", d: <>Ne parliamo in call per capire cosa serve davvero. <Tbc>attrezzatura richiesta</Tbc></> },
-        { t: "Non ho un titolo", d: "Per i requisiti di accesso e per l'attività professionale ti dico con precisione cosa serve, in call." },
-      ]} />
-
-      <Compare n="11" title="I tre livelli, *a confronto*" cols={["Livello 1", "Livello 2", "Livello 3"]} rows={[
-        { label: "Per chi", cells: ["Chi parte da zero", "Chi ha le basi", "Chi massaggia già"] },
-        { label: "Obiettivo", cells: ["Sentire cosa fanno le mani", "Lavorare con sicurezza e fluidità", "Affinare e raccontare il proprio stile"] },
-        { label: "Durata", cells: [<Tbc key="1">ore</Tbc>, <Tbc key="2">ore</Tbc>, <Tbc key="3">ore</Tbc>] },
-        { label: "Requisiti", cells: [<Tbc key="4">requisiti</Tbc>, <Tbc key="5">requisiti</Tbc>, <Tbc key="6">requisiti</Tbc>] },
-      ]} />
-
       <Faq items={[
-        { q: "Posso imparare a massaggiare partendo da zero?", a: "Sì. Il Livello 1 è pensato per chi parte da zero e costruisce le basi." },
-        { q: "È un corso online o in presenza?", a: "Entrambi: lo studio e la dimostrazione online, la pratica diretta in presenza." },
-        { q: "Quanto dura il percorso?", a: <><Tbc>durata e ore per livello</Tbc></>, plain: "La durata sarà indicata per ogni livello." },
-        { q: "Quanto costa?", a: <><Tbc>prezzi e formule</Tbc></>, plain: "I prezzi saranno indicati per ogni livello." },
-        { q: "Rilascia un attestato?", a: <>È previsto un attestato di partecipazione. <Tbc>tipo e validità</Tbc></>, plain: "È previsto un attestato di partecipazione." },
-        { q: "Serve già un titolo o un'esperienza?", a: <><Tbc>requisiti di accesso</Tbc></>, plain: "I requisiti di accesso sono indicati per ogni livello." },
-        { q: "Posso fare solo il livello che mi interessa?", a: "Sì, puoi partire dal livello più adatto a te. In call di orientamento ne parliamo." },
-        { q: "Cosa serve per seguire le lezioni online?", a: "Uno spazio dove esercitarti e una persona di fiducia su cui provare. Per i dettagli, ne parliamo in call." },
-        { q: "Posso poi aprire la mia attività?", a: "Il percorso aiuta a costruire competenza. Per aprire un'attività servono i requisiti previsti dalla legge: chiedi in call." },
-        { q: "C'è una garanzia?", a: "Sì: soddisfatti o rimborsati per tutta la durata del percorso. Serve partecipare agli incontri (online e in presenza) e svolgere gli esercizi richiesti, e dimostrarlo." },
-        { q: "Il metodo è una terapia?", a: "No. È formazione su tecnica manuale e benessere. Non offre promesse di cura né indicazioni mediche." },
+        { q: "I corsi sono online?", a: "Sì: videocorsi che guardi quando vuoi, da telefono o da computer, con 2 call individuali con me per correggere le manovre." },
+        { q: "Posso comprare un solo protocollo?", a: "Sì. Ogni protocollo è un corso a sé, con il suo prezzo." },
+        { q: "Mi serve esperienza?", a: "I corsi sono pensati soprattutto per chi ha già le basi del massaggio. Se parti da zero puoi farli lo stesso: ti alleni di più e usi le call per farti correggere." },
+        { q: "Per quanto tempo posso vedere i corsi?", a: "Per sempre. Le 2 call individuali si usano entro 12 mesi dall'acquisto." },
+        { q: "Rilasciate un attestato?", a: "Sì, un attestato di partecipazione, che si sblocca quando completi il corso. Non è una qualifica riconosciuta dallo Stato." },
+        { q: "Quando escono gli altri protocolli?", a: <>Uno alla volta, nei prossimi mesi. Se vuoi sapere quando esce quello che ti interessa, scrivimi dalla pagina <Link href="/contatti" className="ulink text-ink">Contatti</Link>.</>, plain: "Uno alla volta, nei prossimi mesi. Per sapere quando esce quello che ti interessa, scrivi dalla pagina Contatti." },
+        { q: "È una formazione sanitaria?", a: "No. È formazione su tecniche manuali di benessere, senza promesse di cura né indicazioni mediche." },
       ]} />
-      <CtaBand title="Prima di scegliere, *parliamone*." primary={{ href: "/call-orientamento", label: "Prenota la call con me" }} />
+
+      <section className="section-dark section text-center">
+        <div className="wrap max-w-4xl">
+          <Heading text="Inizia dal drenante: *il trattamento* che le clienti chiedono di più." className="text-4xl md:text-6xl justify-center" />
+          <div className="mt-10 flex justify-center"><Link href="/corsi/massaggio-drenante-flowshape" className="btn btn-primary">Scopri il corso FlowShape <span className="arr">→</span></Link></div>
+        </div>
+      </section>
     </>
   );
 }
