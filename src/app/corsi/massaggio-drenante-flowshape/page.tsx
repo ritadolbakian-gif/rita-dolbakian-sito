@@ -12,11 +12,10 @@ import { CHECKOUT } from "@/lib/products";
 /**
  * Pagina di vendita del corso FlowShape (Accademia RD Method).
  * Testo approvato nel brain: «05. ACCADEMIA/materiali/Pagina di vendita FlowShape testo.md».
- * Prezzo fisso 447 €, niente prezzo barrato, niente garanzia (accesso immediato al contenuto digitale).
+ * Prezzo (447 €) solo nel carrello GoHighLevel, non sulla pagina (scelta di Rita, 9/12). Niente garanzia (accesso immediato al contenuto digitale).
  */
 
 const PATH = "/corsi/massaggio-drenante-flowshape";
-const PRICE = "447 €";
 /** Bonus prime 10 iscritte: aggiornare a mano dopo ogni vendita. A 0 il riquadro sparisce da solo. */
 const POSTI_BONUS = 10;
 const M = "/media/flowshape";
@@ -75,7 +74,6 @@ export default function FlowShape() {
       <JsonLd data={{
         ...courseLd("FlowShape · Corso di massaggio drenante online", "Il protocollo di massaggio drenante di Rita Dolbakian, zona per zona: videocorso, dispensa fotografica, 2 call individuali, gruppo di supporto e attestato di partecipazione.", PATH),
         image: `${base}${M}/copertina-corso.webp`,
-        offers: { "@type": "Offer", price: "447", priceCurrency: "EUR", category: "Paid", availability: "https://schema.org/InStock", url: `${base}${PATH}` },
       }} />
 
       {/* 1 · In alto */}
@@ -317,8 +315,7 @@ export default function FlowShape() {
           <Label t="Il corso completo" />
           <Heading text="FlowShape · *Massaggio drenante*" className="text-5xl md:text-6xl justify-center" />
           <p className="mt-6 text-ivory/70">Videocorso · Dispensa fotografica · Prima, durante e dopo il trattamento · Kit Risultati · 2 call individuali · Gruppo Telegram · Attestato · Accesso per sempre</p>
-          <p className="mt-8 font-display text-7xl md:text-8xl">{PRICE}</p>
-          <div className="mt-8"><Buy center note={false} /></div>
+          <div className="mt-10"><Buy center note={false} /></div>
           <p className="mt-4 text-ivory/70">Paga in un&apos;unica soluzione oppure a rate con Klarna o PayPal.</p>
           <p className="mt-2 text-sm text-ivory/50">Pagamento sicuro · accesso immediato alla tua area riservata</p>
         </div>

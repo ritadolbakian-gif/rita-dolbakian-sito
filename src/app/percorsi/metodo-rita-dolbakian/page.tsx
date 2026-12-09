@@ -10,15 +10,15 @@ import { Crumbs } from "@/components/Crumbs";
 /**
  * Vetrina dell'Accademia RD Method: un protocollo = un corso, ognuno con la sua pagina di vendita.
  * L'indirizzo resta /percorsi/metodo-rita-dolbakian perché è collegato da tutto il sito.
- * Quando un protocollo è pronto: metti `href` e `price`, togli `soon`.
+ * Quando un protocollo è pronto: metti `href` e `img`, togli `soon`. Il prezzo sta solo nel carrello.
  */
 
 export const metadata = meta("Accademia RD Method: i protocolli di massaggio di Rita Dolbakian", "L'Accademia RD Method di Rita Dolbakian: corsi online di massaggio, un protocollo per corso. Il primo è FlowShape, il corso di massaggio drenante.", "/percorsi/metodo-rita-dolbakian", "/media/flowshape/copertina-corso.webp");
 
-type Protocol = { t: string; d: string; img?: string; href?: string; price?: string; soon?: boolean };
+type Protocol = { t: string; d: string; img?: string; href?: string; soon?: boolean };
 
 const PROTOCOLS: Protocol[] = [
-  { t: "FlowShape · Massaggio drenante", d: "Il drenante che si vede dalla prima seduta: gambe leggere, pancia sgonfia, clienti che tornano a pacchetti.", img: "/media/flowshape/copertina-corso.webp", href: "/corsi/massaggio-drenante-flowshape", price: "447 €" },
+  { t: "FlowShape · Massaggio drenante", d: "Il drenante che si vede dalla prima seduta: gambe leggere, pancia sgonfia, clienti che tornano a pacchetti.", img: "/media/flowshape/copertina-corso.webp", href: "/corsi/massaggio-drenante-flowshape" },
   { t: "Massaggio modellante", d: "Per lavorare la silhouette e accompagnare le clienti nei percorsi di rimodellamento.", soon: true },
   { t: "Massaggio linfo-modellante", d: "Il drenante e il modellante insieme, in un unico trattamento.", soon: true },
   { t: "Massaggio drenante viso", d: "Un viso più sgonfio e luminoso, con manovre delicate e precise.", soon: true },
@@ -67,7 +67,7 @@ export default function Accademia() {
                   <div className="p-3 pt-5 flex flex-col flex-1">
                     <h3 className="font-display text-3xl leading-tight">{p.t}</h3>
                     <p className="mt-2 text-stone text-[0.95rem] flex-1">{p.d}</p>
-                    {!p.soon && <p className="mt-5 flex justify-between text-sm font-medium"><span>{p.price}</span><span className="transition-transform duration-500 group-hover:translate-x-2">Scopri il corso →</span></p>}
+                    {!p.soon && <p className="mt-5 flex justify-end text-sm font-medium"><span className="transition-transform duration-500 group-hover:translate-x-2">Scopri il corso →</span></p>}
                   </div>
                 </div>
               );
