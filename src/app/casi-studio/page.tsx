@@ -6,14 +6,14 @@ import { TestimonialWall } from "@/components/TestimonialWall";
 import { meta } from "@/lib/seo";
 import { Crumbs } from "@/components/Crumbs";
 
-export const metadata = meta("Risultati e testimonianze delle allieve", "Casi studio e testimonianze delle allieve di Rita Dolbakian. Risultati dichiarati, esperienze individuali.", "/risultati", "/media/hero-ritratto.webp");
+export const metadata = meta("Casi studio e testimonianze delle allieve", "Casi studio e testimonianze delle allieve di Rita Dolbakian. Risultati dichiarati, esperienze individuali.", "/casi-studio", "/media/hero-ritratto.webp");
 
-export default function Risultati() {
+export default function CasiStudio() {
   return (
     <>
-      <Crumbs trail={[["Risultati", "/risultati"]]} />
+      <Crumbs trail={[["Casi studio", "/casi-studio"]]} />
       <RatingLd />
-      <PageHero dark bgId="hero-stage" eyebrow="Risultati" title="Le storie di chi ha *cambiato* direzione." answer="Qui trovi i casi studio e le testimonianze delle allieve che hanno lavorato con me, con nome, cognome e autorizzazione. Sono esperienze individuali: raccontano un percorso, non promettono un risultato uguale per tutte." />
+      <PageHero dark bgId="hero-stage" eyebrow="Casi studio" title="Le storie di chi ha *cambiato* direzione." answer="Qui trovi i casi studio e le testimonianze delle allieve che hanno lavorato con me, con nome, cognome e autorizzazione. Sono esperienze individuali: raccontano un percorso, non promettono un risultato uguale per tutte." />
       <section className="section">
         <div className="wrap">
           <PressBar />

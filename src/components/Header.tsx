@@ -5,11 +5,11 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, useLayoutEffect } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { NAV, SITE } from "@/lib/site";
+import { ANNOUNCE } from "@/lib/shop";
 
 const PERCORSI = [
   { href: "/percorsi/metodo-agenda", t: "Metodo A.G.E.N.D.A.", d: "Per chi lavora nel benessere e vuole più clienti" },
   { href: "/percorsi/sold-out", t: "Metodo Sold Out", d: "Il massimo affiancamento, a tu per tu con Rita" },
-  { href: "/percorsi/metodo-rita-dolbakian", t: "Accademia RD Method", d: "I miei protocolli di massaggio, online" },
 ];
 
 const Lock = () => (
@@ -58,6 +58,11 @@ export function Header() {
     <>
       <Progress />
       <header className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,color,padding] duration-300 ${light ? "hdr-light text-ivory" : ""} ${solid ? "bg-ivory md:bg-ivory/80 md:backdrop-blur-xl shadow-[0_1px_0_var(--line)] py-2" : "py-3 md:py-5"}`}>
+        {ANNOUNCE.text && !solid && (
+          <Link href={ANNOUNCE.href} className="-mt-3 md:-mt-5 mb-3 md:mb-4 block bg-rose px-4 py-2 text-center text-[0.8rem] md:text-sm text-white transition-colors hover:bg-[#b9405f]">
+            <span className="font-medium">{ANNOUNCE.text}</span> <span className="ml-1 underline underline-offset-4">{ANNOUNCE.cta} →</span>
+          </Link>
+        )}
         <div className="wrap flex items-center justify-between gap-4">
           <Link href="/" className="relative shrink-0" aria-label="Rita Dolbakian, home">
             {/* due loghi sovrapposti, già caricati: il cambio chiaro/scuro è istantaneo */}
@@ -83,7 +88,7 @@ export function Header() {
                   </div>
                 </div>
               ) : (
-                <Link key={n.href} href={n.href} className="navlink" aria-current={cur(n.href)}>{n.label}</Link>
+                <Link key={n.href} href={n.href} className="navlink" aria-current={n.href === "/" ? (path === "/" ? "page" : undefined) : cur(n.href)}>{n.label}{n.badge && <span className="ml-1.5 rounded-full bg-rose px-2 py-0.5 text-[0.62rem] font-medium uppercase tracking-wider text-white">{n.badge}</span>}</Link>
               ),
             )}
           </nav>
@@ -109,7 +114,7 @@ export function Header() {
             <nav className="wrap flex-1 flex flex-col justify-center gap-2 py-6" aria-label="Menu mobile">
               {NAV.map((n, i) => (
                 <motion.div key={n.href} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 + i * 0.06 }}>
-                  <Link href={n.href} onClick={() => setOpen(false)} className="font-display text-4xl sm:text-5xl flex items-baseline gap-4 py-1"><span className="eyebrow !text-ivory/40 w-6">0{i + 1}</span>{n.label}</Link>
+                  <Link href={n.href} onClick={() => setOpen(false)} className="font-display text-4xl sm:text-5xl flex items-baseline gap-4 py-1"><span className="eyebrow !text-ivory/40 w-6">0{i + 1}</span>{n.label}{n.badge && <span className="self-center rounded-full bg-rose px-2.5 py-0.5 font-sans text-xs uppercase tracking-wider text-white">{n.badge}</span>}</Link>
                 </motion.div>
               ))}
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">

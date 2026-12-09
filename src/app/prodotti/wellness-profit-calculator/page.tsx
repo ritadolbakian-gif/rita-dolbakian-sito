@@ -10,7 +10,7 @@ export const metadata = meta("Wellness Profit Calculator: in arrivo a breve", "I
 export default function Page() {
   return (
     <>
-      <Crumbs trail={[["Prodotti digitali", "/prodotti"], ["Wellness Profit Calculator", "/prodotti/wellness-profit-calculator"]]} />
+      <Crumbs trail={[["Shop", "/shop"], ["Wellness Profit Calculator", "/prodotti/wellness-profit-calculator"]]} />
 
       <PageHero dark eyebrow="In arrivo a breve" title="Wellness Profit *Calculator*." answer="Il foglio di calcolo per chi lavora nel benessere in regime forfettario. Non è ancora disponibile." />
 
@@ -21,7 +21,7 @@ export default function Page() {
             <p className="eyebrow !text-rose">In arrivo a breve</p>
             <Heading text="Ci sto *lavorando*." className="text-4xl md:text-5xl" />
             <p className="mt-4 text-stone max-w-md">Il foglio di calcolo non è ancora pronto. Torna presto: lo trovi qui.</p>
-            <p className="mt-6 text-sm"><Link href="/corsi" className="ulink text-ink">Intanto guarda gli altri corsi e prodotti</Link></p>
+            <p className="mt-6 text-sm"><Link href="/shop" className="ulink text-ink">Intanto guarda gli altri corsi e prodotti</Link></p>
           </div>
         </div>
       </section>

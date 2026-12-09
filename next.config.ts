@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/corsi", destination: "/shop", permanent: true },
+      { source: "/prodotti", destination: "/shop", permanent: true },
+      { source: "/risultati", destination: "/casi-studio", permanent: true },
       { source: "/rimborsi", destination: "/termini#recesso", permanent: true },
       { source: "/percorsi/wellness-mastery", destination: "/percorsi/sold-out", permanent: true },
       // privacy e cookie ora sono su iubenda: i vecchi link (email, social, Google) portano lì

@@ -73,7 +73,7 @@ export default function FlowShape() {
   const bonuses = BONUSES.filter((x) => !x.first10 || POSTI_BONUS > 0);
   return (
     <>
-      <Crumbs trail={[["Corsi", "/corsi"], ["Accademia RD Method", "/percorsi/metodo-rita-dolbakian"], ["FlowShape · Massaggio drenante", PATH]]} />
+      <Crumbs trail={[["Shop", "/shop"], ["Accademia RD Method", "/percorsi/metodo-rita-dolbakian"], ["FlowShape · Massaggio drenante", PATH]]} />
       <JsonLd data={{
         ...courseLd("FlowShape · Corso di massaggio drenante online", "Il protocollo di massaggio drenante di Rita Dolbakian, zona per zona: videocorso, dispensa fotografica, 2 call individuali, gruppo di supporto e attestato di partecipazione.", PATH),
         image: `${base}${M}/copertina-corso.webp`,

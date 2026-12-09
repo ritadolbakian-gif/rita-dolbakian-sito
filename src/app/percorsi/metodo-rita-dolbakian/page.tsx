@@ -41,7 +41,7 @@ export default function Accademia() {
   const ready = PROTOCOLS.filter((p) => p.href);
   return (
     <>
-      <Crumbs trail={[["Corsi", "/corsi"], ["Accademia RD Method", "/percorsi/metodo-rita-dolbakian"]]} />
+      <Crumbs trail={[["Shop", "/shop"], ["Accademia RD Method", "/percorsi/metodo-rita-dolbakian"]]} />
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "ItemList", name: "Accademia RD Method: i protocolli di massaggio di Rita Dolbakian",
         itemListElement: ready.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.t, url: `${base}${p.href}` })),
