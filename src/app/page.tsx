@@ -10,7 +10,6 @@ import { TestimonialWall } from "@/components/TestimonialWall";
 import { GuideForm } from "@/components/GuideForm";
 import { Faq } from "@/components/Ui";
 import { InfluencerCollage } from "@/components/Sections";
-import { ShopShowcase } from "@/components/Shop";
 import { getPublished } from "@/lib/blog";
 
 const Label = ({ n, t }: { n?: string; t: string }) => <p className="eyebrow mb-6 flex items-center gap-3"><span className="inline-block h-px w-8 bg-rose" />{n ? `${n} — ` : ""}{t}</p>;
@@ -22,7 +21,6 @@ export default function Home() {
       <Hero />
       <StatsTicker />
 
-      <ShopShowcase />
 
       {/* 01 */}
       <section className="section pt-8">
