@@ -107,6 +107,7 @@ export default function FlowShape() {
           <div>
             <Label n="01" t="Ti riconosci?" />
             <Heading text="Questo protocollo *va bene per te* se…" className="text-5xl md:text-6xl" />
+            <Reveal className="mt-10 hidden lg:block max-w-sm"><Slot kind="foto" src="/media/rita-ritratto-camice.webp" alt="Rita Dolbakian in camice, nel suo studio" label="Rita Dolbakian" ratio="4/5" /></Reveal>
           </div>
           <Reveal>
             <ul className="space-y-3 max-w-2xl">
