@@ -7,6 +7,7 @@ import { TrustBar } from "@/components/Proof";
 import { TestimonialWall } from "@/components/TestimonialWall";
 import { meta } from "@/lib/seo";
 import { Crumbs } from "@/components/Crumbs";
+import { AgendaTimeline } from "@/components/AgendaTimeline";
 
 export const metadata = meta("Metodo A.G.E.N.D.A.: affiancamento di gruppo per operatori del benessere", "Il Metodo A.G.E.N.D.A. di Rita Dolbakian: un affiancamento di gruppo per massaggiatori e operatori del benessere che vogliono farsi trovare, farsi scegliere e riempire l'agenda, insieme a colleghi che fanno il loro stesso lavoro.", "/percorsi/metodo-agenda", "/media/hero-scrive.webp");
 
@@ -50,6 +51,15 @@ export default function MetodoAgenda() {
               <p className="text-ivory">Non sei più da sola a chiederti cosa pubblicare o cosa rispondere. Sei con colleghi che ti capiscono, e con chi ci è già passata.</p>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="section bg-blush/30 overflow-hidden">
+        <div className="wrap">
+          <Label t="Il metodo" />
+          <Heading text="Sei lettere, *un'agenda piena*." className="text-5xl md:text-6xl max-w-3xl" />
+          <Reveal delay={0.15}><p className="mt-5 max-w-xl text-lg text-stone">È la strada che percorriamo insieme, passo dopo passo. Come si lavora su ogni lettera te lo racconto in call.</p></Reveal>
+          <div className="mt-16"><AgendaTimeline /></div>
         </div>
       </section>
 
