@@ -23,8 +23,8 @@ export const NAV: { href: string; label: string; badge?: string }[] = [
 
 /** Contatti: lasciare vuoto finché non confermati. I componenti si attivano da soli quando compilati. */
 export const CONTACT = {
-  email: "", // [DA CONFERMARE]
-  whatsapp: "", // solo cifre con prefisso, es. 393331234567 [DA CONFERMARE]
+  email: "rita.dolbakian@rdacademy.it",
+  whatsapp: "393522360406",
   whatsappMessage: "Ciao Rita, vorrei saperne di più sui tuoi percorsi.",
 };
 
