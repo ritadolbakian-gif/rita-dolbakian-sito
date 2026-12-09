@@ -120,16 +120,20 @@ export default function FlowShape() {
       <section className="section">
         <div className="wrap grid gap-12 lg:grid-cols-[0.9fr_1.1fr] items-start">
           <div>
-            <Label n="01" t="Lo conosci questo momento?" />
-            <Heading text="«Carino. Ma *non è cambiato* molto.»" className="text-5xl md:text-6xl" />
+            <Label n="01" t="Ti riconosci?" />
+            <Heading text="Questo protocollo *va bene per te* se…" className="text-5xl md:text-6xl" />
           </div>
           <Reveal>
-            <div className="space-y-5 text-lg text-stone max-w-2xl">
-              <p>La cliente si alza dal lettino, si guarda le gambe e lo dice. Ti paga, ti saluta… e non la rivedi più.</p>
-              <p>Non è colpa tua. Molti corsi di drenante ti insegnano una sequenza di gesti, ma non ti spiegano <strong className="text-ink">perché</strong> quei gesti funzionano, in che ordine vanno fatti e come si capisce se stai lavorando bene. Il risultato? Un massaggio piacevole, ma che non si vede.</p>
-              <p>E un massaggio che non si vede <strong className="text-ink">non si può far pagare di più</strong>. Non si vende a pacchetti, e le clienti non lo raccontano alle amiche.</p>
-              <p className="font-display text-3xl text-ink leading-snug pt-2">Il drenante è il trattamento che le clienti chiedono di più. Ma solo quello che <em className="kw">dà risultati visibili</em> ti riempie l&apos;agenda.</p>
-            </div>
+            <ul className="space-y-3 max-w-2xl">
+              {[
+                "le clienti ti chiedono il drenante, ma non sei sicura di farlo nel modo giusto",
+                "fai un bel massaggio, ma alla fine la cliente non vede una vera differenza",
+                "vendi sedute singole e fai fatica a proporre un pacchetto",
+                "vorresti alzare i prezzi, ma hai paura che le clienti se ne vadano",
+                "hai già fatto dei corsi, ma ti hanno lasciato solo gesti da ripetere a memoria",
+              ].map((x) => <li key={x} className="flex gap-3 rounded-2xl bg-blush/40 px-6 py-4 text-lg"><span className="text-rose" aria-hidden>✓</span><span>{x}</span></li>)}
+            </ul>
+            <p className="mt-8 font-display text-3xl text-ink leading-snug max-w-2xl">Non è colpa tua: nessuno ti ha insegnato un drenante <em className="kw">che si vede</em>. Ed è proprio questo che cambia tutto: quando la cliente vede il risultato, torna, compra il pacchetto e accetta un prezzo più alto.</p>
           </Reveal>
         </div>
       </section>
@@ -282,7 +286,7 @@ export default function FlowShape() {
       <section className="section">
         <div className="wrap grid gap-6 md:grid-cols-2">
           <Reveal><div className="rounded-3xl bg-blush/30 p-8 md:p-10 h-full">
-            <h3 className="font-display text-4xl">È per te se…</h3>
+            <h3 className="font-display text-4xl">A chi si rivolge</h3>
             <ul className="mt-5 space-y-3 text-stone">
               <li>✓ sei una massaggiatrice, un&apos;estetista o un&apos;operatrice olistica e vuoi aggiungere un drenante che dà risultati visibili</li>
               <li>✓ vuoi vendere pacchetti, non sedute singole</li>
