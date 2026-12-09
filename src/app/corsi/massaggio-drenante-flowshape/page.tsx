@@ -16,7 +16,7 @@ import { CHECKOUT } from "@/lib/products";
  */
 
 const PATH = "/corsi/massaggio-drenante-flowshape";
-/** Bonus prime 10 iscritte: aggiornare a mano dopo ogni vendita. A 0 il riquadro sparisce da solo. */
+/** Bonus 6 e 7 (prime 10 iscritte): aggiornare a mano dopo ogni vendita. A 0 i due bonus spariscono da soli. */
 const POSTI_BONUS = 10;
 const M = "/media/flowshape";
 
@@ -48,12 +48,14 @@ const MESSAGES: { n: number; alt: string }[] = [
   { n: 3, alt: "«Instagram mi ha regalato te quest'anno! Sei diventata la mia massaggiatrice preferita!»" },
 ];
 
-const BONUSES: { i: string; t: string; d: ReactNode; soon?: string }[] = [
+const BONUSES: { i: string; t: string; d: ReactNode; soon?: string; first10?: boolean }[] = [
   { i: "🧺", t: "Prima, durante e dopo il trattamento", d: "Come si gestisce una cabina: il lettino, l'igiene, come ti presenti, l'accoglienza in studio e a domicilio, il comfort della cliente e la chiusura. Tutto quello che fa sentire la cliente in mani esperte." },
   { i: "📏", t: "Il Kit Risultati", soon: "Disponibile dai primi di gennaio", d: <><ol className="list-decimal pl-5 space-y-1"><li>Come si prendono le misure</li><li>Come si fanno le foto</li><li>Come si costruiscono casi studio per vendere i tuoi pacchetti</li></ol><p className="mt-3">Non ti insegno solo a fare il drenante: ti insegno a <strong className="text-ink">far vedere</strong> i risultati.</p></> },
   { i: "📞", t: "2 call individuali con me", d: "Da usare entro 12 mesi. Mi mandi un video mentre fai le manovre, e in call le rivediamo insieme e ti correggo. Come avermi accanto al lettino." },
   { i: "💬", t: "Il gruppo di supporto su Telegram", d: "Solo per chi impara il metodo FlowShape: domande, dubbi, confronto con le altre operatrici. Non resti mai da sola." },
   { i: "🎓", t: "L'attestato di partecipazione", d: "Si sblocca quando hai completato tutto il corso: la prova che il metodo l'hai portato fino in fondo." },
+  { i: "🎁", t: "Il manuale «Instagram Stories che vendono»", first10: true, d: "Valore 37 €. Come usare le stories per far vedere i tuoi risultati e vendere i tuoi pacchetti." },
+  { i: "🎁", t: "Le schede pronte da stampare", first10: true, d: <ul className="space-y-1"><li>— La scheda della cliente, con anamnesi e controindicazioni</li><li>— La scheda delle misure, seduta per seduta</li><li>— Il modulo di consenso per le foto del prima e dopo</li></ul> },
 ];
 
 const COMPARE: [string, string][] = [
@@ -68,6 +70,7 @@ const DISCLAIMER = "I massaggi non fanno dimagrire. Sono un supporto incredibile
 
 export default function FlowShape() {
   const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.ritadolbakian.it";
+  const bonuses = BONUSES.filter((x) => !x.first10 || POSTI_BONUS > 0);
   return (
     <>
       <Crumbs trail={[["Corsi", "/corsi"], ["Accademia RD Method", "/percorsi/metodo-rita-dolbakian"], ["FlowShape · Massaggio drenante", PATH]]} />
@@ -210,14 +213,15 @@ export default function FlowShape() {
 
           {/* I bonus */}
           <div className="mt-6 grid gap-6 md:grid-cols-2">
-            {BONUSES.map((x, i) => (
-              <Reveal key={x.t} delay={(i % 2) * 0.08} className={i === BONUSES.length - 1 && BONUSES.length % 2 ? "md:col-span-2" : ""}>
-                <article className="lift relative h-full overflow-hidden rounded-3xl border border-[var(--line)] bg-blush/30 p-8 md:p-10">
+            {bonuses.map((x, i) => (
+              <Reveal key={x.t} delay={(i % 2) * 0.08} className={i === bonuses.length - 1 && bonuses.length % 2 ? "md:col-span-2" : ""}>
+                <article className={`lift relative h-full overflow-hidden rounded-3xl border p-8 md:p-10 ${x.first10 ? "border-2 border-rose bg-ivory" : "border-[var(--line)] bg-blush/30"}`}>
                   <span className="pointer-events-none absolute -right-2 -top-8 font-display text-[11rem] leading-none text-rose/15" aria-hidden>{i + 1}</span>
                   <div className="relative">
                     <div className="flex flex-wrap items-center gap-3">
                       <span className="rounded-full bg-rose px-4 py-1 text-xs font-medium uppercase tracking-[0.16em] text-white">Bonus {i + 1}</span>
                       {x.soon && <span className="rounded-full border border-rose px-3 py-1 text-xs text-rose">{x.soon}</span>}
+                      {x.first10 && <span className="rounded-full bg-ink px-3 py-1 text-xs text-ivory">Solo per le prime 10 · ne restano {POSTI_BONUS}</span>}
                     </div>
                     <p className="mt-6 text-4xl" aria-hidden>{x.i}</p>
                     <h3 className="font-display text-4xl mt-3 leading-tight">{x.t}</h3>
@@ -291,23 +295,6 @@ export default function FlowShape() {
           </div></Reveal>
         </div>
       </section>
-
-      {/* 10 · Bonus prime 10 */}
-      {POSTI_BONUS > 0 && (
-        <section className="section bg-blush/30">
-          <div className="wrap max-w-4xl">
-            <div className="rounded-3xl border-2 border-rose bg-ivory p-8 md:p-12">
-              <p className="eyebrow !text-rose">Bonus per le prime 10 iscritte · ne restano {POSTI_BONUS}</p>
-              <Heading text="Se sei tra le prime 10, *ricevi anche*:" className="text-4xl md:text-5xl" />
-              <div className="mt-8 grid gap-6 md:grid-cols-2">
-                <div><h3 className="font-display text-3xl">🎁 Il manuale «Instagram Stories che vendono»</h3><p className="mt-2 text-stone">Valore 37 €. Come usare le stories per far vedere i tuoi risultati e vendere i pacchetti.</p></div>
-                <div><h3 className="font-display text-3xl">🎁 Le schede pronte da stampare</h3><ul className="mt-2 space-y-1 text-stone"><li>— La scheda della cliente, con anamnesi e controindicazioni</li><li>— La scheda delle misure, seduta per seduta</li><li>— Il modulo di consenso per le foto del prima e dopo</li></ul></div>
-              </div>
-              <p className="mt-8 text-sm text-stone">Finite le 10, i bonus si chiudono.</p>
-            </div>
-          </div>
-        </section>
-      )}
 
       {/* 11 · Prezzo */}
       <section id="acquista" className="section-dark section scroll-mt-24">
