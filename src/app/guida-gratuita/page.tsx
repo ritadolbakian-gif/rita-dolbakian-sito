@@ -34,10 +34,10 @@ export default function Guida() {
         <a href="#dentro" className="btn btn-ghost">Cosa trovi dentro</a>
       </PageHero>
 
-      <section id="modulo" className="section pt-10 scroll-mt-24">
+      <section className="section pt-10">
         <div className="wrap grid items-center gap-14 lg:grid-cols-[0.85fr_1.15fr]">
-          <Reveal><GuideBook className="w-[68%] max-w-[340px] mx-auto lg:max-w-[380px]" priority /></Reveal>
-          <div>
+          <Reveal className="order-last lg:order-none"><GuideBook className="w-[68%] max-w-[340px] mx-auto lg:max-w-[380px]" priority /></Reveal>
+          <div id="modulo" className="scroll-mt-24">
             <Label t="Gratis, via email" />
             <Heading text="Dimmi dove *mandartela*." className="text-5xl md:text-6xl" />
             <p className="mt-4 text-stone max-w-md">Una email con la guida, e basta.</p>

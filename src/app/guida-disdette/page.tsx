@@ -30,10 +30,10 @@ export default function GuidaDisdette() {
         <a href="#dentro" className="btn btn-ghost">Cosa trovi dentro</a>
       </PageHero>
 
-      <section id="modulo" className="section pt-10 scroll-mt-24">
+      <section className="section pt-10">
         <div className="wrap grid items-center gap-14 lg:grid-cols-[0.85fr_1.15fr]">
-          <Reveal><GuideBook id="guida-disdette-copertina" ratio="420 / 747" className="w-[58%] max-w-[290px] mx-auto lg:max-w-[320px]" priority /></Reveal>
-          <div>
+          <Reveal className="order-last lg:order-none"><GuideBook id="guida-disdette-copertina" ratio="420 / 747" className="w-[58%] max-w-[290px] mx-auto lg:max-w-[320px]" priority /></Reveal>
+          <div id="modulo" className="scroll-mt-24">
             <Label t="Gratis, subito" />
             <Heading text="Dimmi chi sei e *scaricala*." className="text-5xl md:text-6xl" />
             <p className="mt-4 text-stone max-w-md">Compila il modulo: subito dopo si apre la pagina con la guida.</p>
