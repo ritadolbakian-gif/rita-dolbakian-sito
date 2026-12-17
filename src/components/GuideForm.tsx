@@ -36,6 +36,11 @@ export function GuideForm({ className = "", height = 638 }: { className?: string
   return <GhlForm id="kJW39OTeJDTngYTAZA4a" name="Form Guida" height={height} className={className} />;
 }
 
+/** Form della guida «Basta disdette all'ultimo». */
+export function GuidaDisdetteForm({ className = "", height = 645 }: { className?: string; height?: number }) {
+  return <GhlForm id="5I3muqg8pX5U9XXqMUsq" name="Form Guida Disdette" height={height} className={className} />;
+}
+
 /**
  * Quiz GoHighLevel incorporato.
  * form_embed.js serve per l'handshake di ridimensionamento ("[iFrameSizer]id:altezza:larghezza:tipo"),

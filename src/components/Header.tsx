@@ -141,6 +141,8 @@ export function StickyCta() {
     <div className={`sm:hidden fixed inset-x-3 z-40 transition-all duration-500 ${show ? "translate-y-0 opacity-100" : "translate-y-24 opacity-0 pointer-events-none"}`} style={{ bottom: "max(0.75rem, env(safe-area-inset-bottom))" }}>
       {path.startsWith("/guida-gratuita")
         ? <a href="#modulo" className="btn btn-primary w-full justify-center shadow-xl">Ricevi la guida via email</a>
+        : path === "/guida-disdette"
+        ? <a href="#modulo" className="btn btn-primary w-full justify-center shadow-xl">Scarica la guida gratis</a>
         : <Link href="/call-orientamento" className="btn btn-primary w-full justify-center shadow-xl">Prenota la call</Link>}
     </div>
   );

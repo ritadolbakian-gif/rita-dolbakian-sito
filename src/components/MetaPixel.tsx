@@ -21,6 +21,7 @@ const SPECIAL: Record<string, string> = {
   "/formazione-certificata": "Formazione certificata",
   "/call-orientamento": "Call di orientamento",
   "/guida-gratuita": "Guida Metodo A.G.E.N.D.A.",
+  "/guida-disdette": "Guida Basta disdette all'ultimo",
   "/quiz-diagnostico": "Quiz diagnostico",
 };
 
@@ -42,6 +43,9 @@ function track(path: string) {
     // pagina di ringraziamento dopo il form della guida
     fbq("track", "Lead", { content_name: "Guida Metodo A.G.E.N.D.A." });
     fbq("trackCustom", "LeadGuida", { content_name: "Guida Metodo A.G.E.N.D.A." });
+  } else if (path === "/guida-disdette/pronta") {
+    fbq("track", "Lead", { content_name: "Guida Basta disdette all'ultimo" });
+    fbq("trackCustom", "LeadGuida", { content_name: "Guida Basta disdette all'ultimo" });
   } else if (/^\/blog\/(?!categoria\/)[^/]+$/.test(path)) {
     fbq("track", "ViewContent", { content_type: "article", content_category: "Blog", content_ids: [path.slice(6)], content_name: path.slice(6) });
   } else if (SPECIAL[path]) {
