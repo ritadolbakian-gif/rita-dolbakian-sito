@@ -2,14 +2,49 @@
 import Script from "next/script";
 import { useEffect, useRef } from "react";
 
-/** Form GoHighLevel (LeadConnector) incorporato. */
+/**
+ * Tiene visibile un iframe GHL: form_embed.js a volte lo scambia per un popup e lo nasconde
+ * (opacity 0, left -9999px, display none), soprattutto su iPhone. Applica l'altezza comunicata via iFrameSizer.
+ */
+function useKeepVisible(ref: React.RefObject<HTMLIFrameElement | null>, minHeight = 0) {
+  useEffect(() => {
+    const f = ref.current;
+    if (!f) return;
+    let h = 0;
+    const fix = () => {
+      const st = f.style;
+      if (st.opacity === "0" || st.visibility === "hidden" || st.left === "-9999px" || st.position === "absolute" || st.position === "fixed" || st.display === "none" || st.width === "0px") {
+        st.opacity = "1"; st.visibility = "visible"; st.left = ""; st.top = ""; st.position = "relative"; st.display = "block"; st.pointerEvents = "auto"; st.width = "100%";
+      }
+      const want = Math.max(h, minHeight);
+      if (want && f.getBoundingClientRect().height < want - 1) st.height = `${want}px`;
+    };
+    const mo = new MutationObserver(fix);
+    mo.observe(f, { attributes: true, attributeFilter: ["style", "class", "hidden"] });
+    const onMsg = (e: MessageEvent) => {
+      if (!String(e.origin).includes("leadconnectorhq.com") || typeof e.data !== "string") return;
+      const m = e.data.match(/^\[iFrameSizer\][^:]*:(\d+(?:\.\d+)?):/);
+      if (m) { h = Math.ceil(Number(m[1])); fix(); }
+    };
+    window.addEventListener("message", onMsg);
+    fix();
+    const t = window.setInterval(fix, 1000);
+    const stop = window.setTimeout(() => window.clearInterval(t), 15000);
+    return () => { mo.disconnect(); window.removeEventListener("message", onMsg); window.clearInterval(t); window.clearTimeout(stop); };
+  }, [ref, minHeight]);
+}
+
+/** Form GoHighLevel (LeadConnector) incorporato, con link di riserva al modulo a pagina intera. */
 export function GhlForm({ id, name, height, className = "" }: { id: string; name: string; height: number; className?: string }) {
+  const ref = useRef<HTMLIFrameElement>(null);
+  useKeepVisible(ref, height);
+  const url = `https://api.leadconnectorhq.com/widget/form/${id}`;
   return (
     <div className={className}>
       <iframe
-        src={`https://api.leadconnectorhq.com/widget/form/${id}`}
-        style={{ width: "100%", height: `${height}px`, border: "none", borderRadius: 12 }}
-        loading="lazy"
+        ref={ref}
+        src={url}
+        style={{ width: "100%", height: `${height}px`, border: "none", borderRadius: 12, display: "block" }}
         id={`inline-${id}`}
         data-layout="{'id':'INLINE'}"
         data-trigger-type="alwaysShow"
@@ -26,6 +61,7 @@ export function GhlForm({ id, name, height, className = "" }: { id: string; name
         data-cookie-consent-provider="auto"
         title={name}
       />
+      <p className="mt-3 text-sm text-stone">Non vedi il modulo? <a href={url} className="ulink text-ink">Aprilo qui</a>.</p>
       <Script src="https://link.msgsndr.com/js/form_embed.js" strategy="lazyOnload" />
     </div>
   );
