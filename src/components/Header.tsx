@@ -6,6 +6,7 @@ import { useEffect, useState, useLayoutEffect } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { NAV, SITE } from "@/lib/site";
 import { ANNOUNCE } from "@/lib/shop";
+import { CHECKOUT } from "@/lib/products";
 
 import { SERVIZI } from "@/lib/servizi";
 const PERCORSI = SERVIZI;
@@ -143,6 +144,8 @@ export function StickyCta() {
         ? <a href="#modulo" className="btn btn-primary w-full justify-center shadow-xl">Ricevi la guida via email</a>
         : path === "/guida-disdette"
         ? <a href="#modulo" className="btn btn-primary w-full justify-center shadow-xl">Scarica la guida gratis</a>
+        : path === "/corsi/massaggio-drenante-flowshape"
+        ? <a href={CHECKOUT.flowshape} rel="noopener" className="btn btn-primary w-full justify-center shadow-xl">Voglio il FlowShape <span className="arr">→</span></a>
         : <Link href="/call-orientamento" className="btn btn-primary w-full justify-center shadow-xl">Prenota la call</Link>}
     </div>
   );
