@@ -35,7 +35,7 @@ function useKeepVisible(ref: React.RefObject<HTMLIFrameElement | null>, minHeigh
 }
 
 /** Form GoHighLevel (LeadConnector) incorporato, con link di riserva al modulo a pagina intera. */
-export function GhlForm({ id, name, height, className = "" }: { id: string; name: string; height: number; className?: string }) {
+export function GhlForm({ id, name, height, className = "", allow }: { id: string; name: string; height: number; className?: string; allow?: string }) {
   const ref = useRef<HTMLIFrameElement>(null);
   useKeepVisible(ref, height);
   const url = `https://api.leadconnectorhq.com/widget/form/${id}`;
@@ -44,6 +44,7 @@ export function GhlForm({ id, name, height, className = "" }: { id: string; name
       <iframe
         ref={ref}
         src={url}
+        allow={allow}
         style={{ width: "100%", height: `${height}px`, border: "none", borderRadius: 12, display: "block" }}
         id={`inline-${id}`}
         data-layout="{'id':'INLINE'}"
@@ -75,6 +76,11 @@ export function GuideForm({ className = "", height = 638 }: { className?: string
 /** Form della guida «Basta disdette all'ultimo». */
 export function GuidaDisdetteForm({ className = "", height = 645 }: { className?: string; height?: number }) {
   return <GhlForm id="5I3muqg8pX5U9XXqMUsq" name="Form Guida Disdette" height={height} className={className} />;
+}
+
+/** Modulo di pagamento del FlowShape. `allow="payment"` serve a Google Pay e Apple Pay dentro l'iframe. */
+export function FlowShapeCheckoutForm({ className = "", height = 1500 }: { className?: string; height?: number }) {
+  return <GhlForm id="Ia097t8NIkgnLWdR5c3q" name="Pagamento FlowShape" height={height} className={className} allow="payment" />;
 }
 
 /**

@@ -137,7 +137,7 @@ export function StickyCta() {
     window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
-  if (path.startsWith("/call-orientamento") || path.startsWith("/area-privata")) return null;
+  if (path.startsWith("/call-orientamento") || path.startsWith("/area-privata") || path.endsWith("/acquista")) return null;
   return (
     <div className={`sm:hidden fixed inset-x-3 z-40 transition-all duration-500 ${show ? "translate-y-0 opacity-100" : "translate-y-24 opacity-0 pointer-events-none"}`} style={{ bottom: "max(0.75rem, env(safe-area-inset-bottom))" }}>
       {path.startsWith("/guida-gratuita")
@@ -145,7 +145,7 @@ export function StickyCta() {
         : path === "/guida-disdette"
         ? <a href="#modulo" className="btn btn-primary w-full justify-center shadow-xl">Scarica la guida gratis</a>
         : path === "/corsi/massaggio-drenante-flowshape"
-        ? <a href={CHECKOUT.flowshape} rel="noopener" className="btn btn-primary w-full justify-center shadow-xl">Voglio il FlowShape <span className="arr">→</span></a>
+        ? <Link href={CHECKOUT.flowshape} className="btn btn-primary w-full justify-center shadow-xl">Voglio il FlowShape <span className="arr">→</span></Link>
         : <Link href="/call-orientamento" className="btn btn-primary w-full justify-center shadow-xl">Prenota la call</Link>}
     </div>
   );
