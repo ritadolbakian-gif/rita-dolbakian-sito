@@ -53,7 +53,7 @@ export function FlowShapeCheckout() {
         <div className="rounded-3xl bg-white p-6 shadow-[0_20px_60px_-40px_rgba(0,0,0,.4)] md:p-8 lg:sticky lg:top-28">
           <h2 className="font-display text-3xl">Cosa ricevi</h2>
           <ul className="mt-5 space-y-3 text-stone">{INCLUDE.map((x) => <li key={x} className="flex gap-3"><span className="text-rose" aria-hidden="true">✓</span>{x}</li>)}</ul>
-          <button type="button" onClick={() => setOpen(true)} className="btn btn-primary mt-8 w-full justify-center">Compra FlowShape <span className="arr">→</span></button>
+          <button type="button" onClick={() => setOpen(true)} className="btn btn-primary mt-8 w-full justify-center">Sì, voglio FlowShape <span className="arr">→</span></button>
           <div className="mt-5 space-y-2 text-sm text-stone">
             <p>Paghi con carta, Klarna o PayPal, anche a rate.</p>
             <p>Hai un codice sconto? Lo inserisci nel prossimo passaggio.</p>
