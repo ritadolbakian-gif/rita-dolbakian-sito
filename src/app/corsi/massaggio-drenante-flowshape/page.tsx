@@ -17,7 +17,7 @@ import { CHECKOUT } from "@/lib/products";
 
 const PATH = "/corsi/massaggio-drenante-flowshape";
 /** Bonus 6 e 7 (prime 10 iscritte): aggiornare a mano dopo ogni vendita. A 0 i due bonus spariscono da soli. */
-const POSTI_BONUS = 10;
+const POSTI_BONUS = 5;
 const M = "/media/flowshape";
 
 export const metadata = meta(
