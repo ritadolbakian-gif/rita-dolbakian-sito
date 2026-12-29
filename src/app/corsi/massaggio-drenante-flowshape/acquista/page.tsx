@@ -21,7 +21,7 @@ export default function AcquistaFlowShape() {
       <div className="wrap">
         <Link href={SALES} className="ulink text-sm text-stone">← Torna alla pagina del corso</Link>
         <div className="mt-6 grid items-start gap-8 lg:grid-cols-2 lg:gap-12">
-          <div className="rounded-3xl bg-blush/40 p-5 md:p-7 lg:sticky lg:top-28">
+          <div className="rounded-3xl bg-blush/40 p-5 md:p-7">
             <Image src="/media/flowshape/copertina-corso.webp" alt="Copertina del corso FlowShape · Protocollo Drenante di Rita Dolbakian" width={1280} height={720} sizes="(min-width: 1024px) 45vw, 90vw" priority className="h-auto w-full rounded-2xl" />
             <h1 className="mt-6 font-display text-3xl md:text-4xl"><span className="text-rose">FlowShape</span> · Protocollo Drenante</h1>
             <div className="mt-4 space-y-4 text-stone">
